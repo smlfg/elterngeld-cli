@@ -98,14 +98,21 @@ def plane(
     if after14 and not _fortlaufend(after14):
         verstoesse.append("Der Bezug nach Lebensmonat 14 muss lückenlos sein.")
 
+    art_name = {
+        BASIS: "basis",
+        PLUS: "plus",
+        BONUS: "bonus",
+        KEIN_BEZUG: "kein",
+    }
     monate: list[dict[str, Any]] = []
     for monat in range(1, PLANUNG_ANZAHL_MONATE + 1):
-        eintrag: dict[str, Any] = {"lebensmonat": monat}
+        a = art_name[plan_a[monat - 1]]
+        b = art_name[plan_b[monat - 1]]
+        if a == "kein" and b == "kein":
+            continue
+        eintrag: dict[str, Any] = {"lebensmonat": monat, "a": a}
         if elternteile == 2:
-            eintrag["a"] = plan_a[monat - 1]
-            eintrag["b"] = plan_b[monat - 1]
-        else:
-            eintrag["a"] = plan_a[monat - 1]
+            eintrag["b"] = b
         monate.append(eintrag)
 
     return {

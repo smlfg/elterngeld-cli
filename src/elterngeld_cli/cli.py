@@ -485,17 +485,36 @@ def _berechne_kommando(args: argparse.Namespace, json_flag: bool) -> int:
     return 0
 
 
+def _planer_tabelle(daten: dict[str, Any]) -> list[str]:
+    zeilen: list[str] = []
+    if not daten["monate"]:
+        return zeilen
+    zweit = daten["elternteile"] == 2
+    kopf = ["Lebensmonat", "A"] + (["B"] if zweit else [])
+    zeilen.append("  ".join(kopf))
+    for eintrag in daten["monate"]:
+        reihe = [str(eintrag["lebensmonat"]), eintrag["a"]]
+        if zweit:
+            reihe.append(eintrag["b"])
+        zeilen.append("  ".join(reihe))
+    return zeilen
+
+
 def _planer_kommando(args: argparse.Namespace, json_flag: bool) -> int:
+    hat_plan = args.a is not None or args.b is not None
     daten = plane(args.a, args.b, args.alleinerziehend)
+    if not hat_plan:
+        daten["verstoesse"] = []
+        daten["beispiel"] = "elterngeld planer --a basis:1-12 --b basis:13-14"
     if json_flag:
         _json_ausgabe(daten)
-        return 2 if daten["verstoesse"] else 0
+        return 2 if hat_plan and daten["verstoesse"] else 0
 
-    if not args.a and not args.b:
+    if not hat_plan:
         print(f"Basis-Kontingent: {daten['kontingent']['basis']} Monate")
         print(f"Plus-Kontingent: {daten['kontingent']['plus']} Monate")
         print(f"Bonus-Kontingent: {daten['kontingent']['bonus']} Monate")
-        print("Beispiel: elterngeld planer --a basis:1-12 --b basis:13-14")
+        print(f"Beispiel: {daten['beispiel']}")
         return 0
 
     partner = daten["kontingent"]["basis"] - 12
@@ -517,6 +536,8 @@ def _planer_kommando(args: argparse.Namespace, json_flag: bool) -> int:
             print(f"- {verstoss}")
         return 2
     print("Keine Regelverstöße")
+    for zeile in _planer_tabelle(daten):
+        print(zeile)
     return 0
 
 
