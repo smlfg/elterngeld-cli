@@ -1,0 +1,7002 @@
+[
+{
+"eingabe": {
+"brutto": 929.06,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-21"
+},
+"netto": 660.49
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-09-27"
+},
+"netto": 800
+},
+{
+"eingabe": {
+"brutto": 3792.3,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-16"
+},
+"netto": 2597.78
+},
+{
+"eingabe": {
+"brutto": 8809.66,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-24"
+},
+"netto": 4909.47
+},
+{
+"eingabe": {
+"brutto": 6337.29,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.971,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-10"
+},
+"netto": 3710.48
+},
+{
+"eingabe": {
+"brutto": 5353.52,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-04"
+},
+"netto": 3322.2
+},
+{
+"eingabe": {
+"brutto": 10681.41,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-01"
+},
+"netto": 6318.86
+},
+{
+"eingabe": {
+"brutto": 7605.02,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.801,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-08"
+},
+"netto": 4482.19
+},
+{
+"eingabe": {
+"brutto": 2420.09,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-10-17"
+},
+"netto": 2165.34
+},
+{
+"eingabe": {
+"brutto": 9079.05,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-22"
+},
+"netto": 4744.04
+},
+{
+"eingabe": {
+"brutto": 155.87,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-10"
+},
+"netto": 155.87
+},
+{
+"eingabe": {
+"brutto": 6085.31,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-09-26"
+},
+"netto": 6085.31
+},
+{
+"eingabe": {
+"brutto": 7000.95,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-04-04"
+},
+"netto": 7000.95
+},
+{
+"eingabe": {
+"brutto": 868.57,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-20"
+},
+"netto": 629.37
+},
+{
+"eingabe": {
+"brutto": 2000,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-19"
+},
+"netto": 1482.5
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-27"
+},
+"netto": 2805.13
+},
+{
+"eingabe": {
+"brutto": 3468.65,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-22"
+},
+"netto": 2222.58
+},
+{
+"eingabe": {
+"brutto": 556,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-26"
+},
+"netto": 556
+},
+{
+"eingabe": {
+"brutto": 2663.19,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-05"
+},
+"netto": 1479.51
+},
+{
+"eingabe": {
+"brutto": 802.56,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-08"
+},
+"netto": 670.2
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-04"
+},
+"netto": 576.26
+},
+{
+"eingabe": {
+"brutto": 918.97,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-09"
+},
+"netto": 755.12
+},
+{
+"eingabe": {
+"brutto": 7855.04,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-20"
+},
+"netto": 4548.65
+},
+{
+"eingabe": {
+"brutto": 9820.23,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-05-13"
+},
+"netto": 9820.23
+},
+{
+"eingabe": {
+"brutto": 4104.21,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-04-02"
+},
+"netto": 4104.21
+},
+{
+"eingabe": {
+"brutto": 300,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-12"
+},
+"netto": 300
+},
+{
+"eingabe": {
+"brutto": 9524.54,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-05-03"
+},
+"netto": 9524.54
+},
+{
+"eingabe": {
+"brutto": 7362.26,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-11"
+},
+"netto": 3603.48
+},
+{
+"eingabe": {
+"brutto": 4198.05,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-28"
+},
+"netto": 2702.3
+},
+{
+"eingabe": {
+"brutto": 8546.9,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-27"
+},
+"netto": 4623.25
+},
+{
+"eingabe": {
+"brutto": 4383.61,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.975,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-22"
+},
+"netto": 2850.1
+},
+{
+"eingabe": {
+"brutto": 8450,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-02"
+},
+"netto": 4523.3
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-04-01"
+},
+"netto": 10000
+},
+{
+"eingabe": {
+"brutto": 2241.89,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-07-09"
+},
+"netto": 2241.89
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-08-24"
+},
+"netto": 3701.84
+},
+{
+"eingabe": {
+"brutto": 9710.93,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-04-06"
+},
+"netto": 9710.93
+},
+{
+"eingabe": {
+"brutto": 1999.99,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-21"
+},
+"netto": 1561.74
+},
+{
+"eingabe": {
+"brutto": 6014.49,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-15"
+},
+"netto": 3062.79
+},
+{
+"eingabe": {
+"brutto": 3400.16,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.77,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-07"
+},
+"netto": 2366.58
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-25"
+},
+"netto": 5040.3
+},
+{
+"eingabe": {
+"brutto": 813.91,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-22"
+},
+"netto": 639.98
+},
+{
+"eingabe": {
+"brutto": 10019.91,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-03"
+},
+"netto": 5353.3
+},
+{
+"eingabe": {
+"brutto": 10095.85,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-21"
+},
+"netto": 4175.94
+},
+{
+"eingabe": {
+"brutto": 11144.52,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-10"
+},
+"netto": 5473.68
+},
+{
+"eingabe": {
+"brutto": 1733.34,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-10-16"
+},
+"netto": 1733.34
+},
+{
+"eingabe": {
+"brutto": 11434,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-24"
+},
+"netto": 4950.28
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-01"
+},
+"netto": 1226.41
+},
+{
+"eingabe": {
+"brutto": 10236.17,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-02"
+},
+"netto": 4159.47
+},
+{
+"eingabe": {
+"brutto": 5756.75,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-11"
+},
+"netto": 3642.67
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-24"
+},
+"netto": 3275.75
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-20"
+},
+"netto": 417.59
+},
+{
+"eingabe": {
+"brutto": 2876.72,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-04-21"
+},
+"netto": 2517.58
+},
+{
+"eingabe": {
+"brutto": 4673.35,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-20"
+},
+"netto": 2335.39
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-25"
+},
+"netto": 4610.67
+},
+{
+"eingabe": {
+"brutto": 5926.49,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-16"
+},
+"netto": 4004.77
+},
+{
+"eingabe": {
+"brutto": 2310.23,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-01"
+},
+"netto": 1391.92
+},
+{
+"eingabe": {
+"brutto": 2676.26,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-22"
+},
+"netto": 1859.56
+},
+{
+"eingabe": {
+"brutto": 2458.3,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.84,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-03"
+},
+"netto": 1771.19
+},
+{
+"eingabe": {
+"brutto": 2500,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-10"
+},
+"netto": 1865.75
+},
+{
+"eingabe": {
+"brutto": 11288.11,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-02-23"
+},
+"netto": 11288.11
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-17"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 10351.73,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-15"
+},
+"netto": 5174.45
+},
+{
+"eingabe": {
+"brutto": 9573.1,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-08"
+},
+"netto": 4001.98
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-25"
+},
+"netto": 897.26
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-26"
+},
+"netto": 4506.34
+},
+{
+"eingabe": {
+"brutto": 3585.64,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-01-04"
+},
+"netto": 3585.64
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-07"
+},
+"netto": 5402.67
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-05-13"
+},
+"netto": 2770.42
+},
+{
+"eingabe": {
+"brutto": 3917.79,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-05"
+},
+"netto": 2123.55
+},
+{
+"eingabe": {
+"brutto": 3000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-13"
+},
+"netto": 2331.67
+},
+{
+"eingabe": {
+"brutto": 7114.72,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-11"
+},
+"netto": 4194.8
+},
+{
+"eingabe": {
+"brutto": 10824.21,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-15"
+},
+"netto": 4785.49
+},
+{
+"eingabe": {
+"brutto": 6862.25,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.702,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-09-19"
+},
+"netto": 4343.01
+},
+{
+"eingabe": {
+"brutto": 3500,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-24"
+},
+"netto": 2353.42
+},
+{
+"eingabe": {
+"brutto": 5637.18,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-09"
+},
+"netto": 2776.67
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-03"
+},
+"netto": 2834.86
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-17"
+},
+"netto": 664.34
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-07"
+},
+"netto": 1760.01
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-20"
+},
+"netto": 2956.92
+},
+{
+"eingabe": {
+"brutto": 4885.03,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-08-13"
+},
+"netto": 3966.45
+},
+{
+"eingabe": {
+"brutto": 1405.29,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-06-12"
+},
+"netto": 1405.29
+},
+{
+"eingabe": {
+"brutto": 158.5,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-26"
+},
+"netto": 158.5
+},
+{
+"eingabe": {
+"brutto": 8023.93,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-08"
+},
+"netto": 4371.79
+},
+{
+"eingabe": {
+"brutto": 2967.9,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-28"
+},
+"netto": 2393
+},
+{
+"eingabe": {
+"brutto": 1286.61,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-22"
+},
+"netto": 1145.43
+},
+{
+"eingabe": {
+"brutto": 10089,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-12"
+},
+"netto": 5188.2
+},
+{
+"eingabe": {
+"brutto": 6818.97,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.762,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-08-13"
+},
+"netto": 6818.97
+},
+{
+"eingabe": {
+"brutto": 8241.77,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-13"
+},
+"netto": 4628.92
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-09"
+},
+"netto": 4354.33
+},
+{
+"eingabe": {
+"brutto": 1500,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-05"
+},
+"netto": 1186.86
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-18"
+},
+"netto": 822.41
+},
+{
+"eingabe": {
+"brutto": 147.26,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.965,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-05-04"
+},
+"netto": 147.26
+},
+{
+"eingabe": {
+"brutto": 1500,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-13"
+},
+"netto": 1198.48
+},
+{
+"eingabe": {
+"brutto": 9014.89,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-25"
+},
+"netto": 4012.6
+},
+{
+"eingabe": {
+"brutto": 11809.74,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-06-08"
+},
+"netto": 7774.81
+},
+{
+"eingabe": {
+"brutto": 1341.23,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-04-13"
+},
+"netto": 1331.07
+},
+{
+"eingabe": {
+"brutto": 2009.63,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-07-06"
+},
+"netto": 1938.22
+},
+{
+"eingabe": {
+"brutto": 7015.94,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-20"
+},
+"netto": 4092.01
+},
+{
+"eingabe": {
+"brutto": 2204.15,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-11"
+},
+"netto": 1590.62
+},
+{
+"eingabe": {
+"brutto": 2000,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-06"
+},
+"netto": 1232.67
+},
+{
+"eingabe": {
+"brutto": 1500,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-10"
+},
+"netto": 1201.21
+},
+{
+"eingabe": {
+"brutto": 556,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-08-12"
+},
+"netto": 556
+},
+{
+"eingabe": {
+"brutto": 6640.68,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-13"
+},
+"netto": 3865.3
+},
+{
+"eingabe": {
+"brutto": 9418.31,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-03"
+},
+"netto": 4963.39
+},
+{
+"eingabe": {
+"brutto": 8735.82,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-18"
+},
+"netto": 4526.66
+},
+{
+"eingabe": {
+"brutto": 6591.44,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-12-15"
+},
+"netto": 4338.21
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-01"
+},
+"netto": 1580.01
+},
+{
+"eingabe": {
+"brutto": 529.44,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-13"
+},
+"netto": 529.44
+},
+{
+"eingabe": {
+"brutto": 8473.91,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-02"
+},
+"netto": 3613.11
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-01"
+},
+"netto": 4007.43
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-27"
+},
+"netto": 2999.96
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-13"
+},
+"netto": 6805.37
+},
+{
+"eingabe": {
+"brutto": 6800.58,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-01"
+},
+"netto": 3917.4
+},
+{
+"eingabe": {
+"brutto": 3000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-21"
+},
+"netto": 2144.34
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-21"
+},
+"netto": 1277.01
+},
+{
+"eingabe": {
+"brutto": 2000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-24"
+},
+"netto": 1580
+},
+{
+"eingabe": {
+"brutto": 8085.16,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-08"
+},
+"netto": 4464.72
+},
+{
+"eingabe": {
+"brutto": 556.01,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-04"
+},
+"netto": 556.01
+},
+{
+"eingabe": {
+"brutto": 8940.82,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-28"
+},
+"netto": 4692.22
+},
+{
+"eingabe": {
+"brutto": 10653.32,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-09"
+},
+"netto": 5247.85
+},
+{
+"eingabe": {
+"brutto": 11496.03,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.944,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-04"
+},
+"netto": 5706.19
+},
+{
+"eingabe": {
+"brutto": 1621.77,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-05"
+},
+"netto": 1094.31
+},
+{
+"eingabe": {
+"brutto": 6028.76,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-03-19"
+},
+"netto": 6028.76
+},
+{
+"eingabe": {
+"brutto": 6408.36,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-28"
+},
+"netto": 4267.27
+},
+{
+"eingabe": {
+"brutto": 3660.14,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-10-18"
+},
+"netto": 3660.14
+},
+{
+"eingabe": {
+"brutto": 3687.23,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-22"
+},
+"netto": 1967.2
+},
+{
+"eingabe": {
+"brutto": 11469.67,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-02-14"
+},
+"netto": 11469.67
+},
+{
+"eingabe": {
+"brutto": 817.71,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-27"
+},
+"netto": 584.51
+},
+{
+"eingabe": {
+"brutto": 3990.29,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-17"
+},
+"netto": 2933.5
+},
+{
+"eingabe": {
+"brutto": 8482.77,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-04"
+},
+"netto": 4653.83
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-08"
+},
+"netto": 2824.72
+},
+{
+"eingabe": {
+"brutto": 10862.72,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-28"
+},
+"netto": 5393.85
+},
+{
+"eingabe": {
+"brutto": 10123.75,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-27"
+},
+"netto": 4495.79
+},
+{
+"eingabe": {
+"brutto": 4586.27,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.753,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-08"
+},
+"netto": 3512.97
+},
+{
+"eingabe": {
+"brutto": 10536.08,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-10-23"
+},
+"netto": 6524.1
+},
+{
+"eingabe": {
+"brutto": 11815.81,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-15"
+},
+"netto": 6681.66
+},
+{
+"eingabe": {
+"brutto": 3526.58,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-20"
+},
+"netto": 1946.5
+},
+{
+"eingabe": {
+"brutto": 2325.22,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-27"
+},
+"netto": 1333.83
+},
+{
+"eingabe": {
+"brutto": 6607.62,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-28"
+},
+"netto": 3297.55
+},
+{
+"eingabe": {
+"brutto": 300,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-01-16"
+},
+"netto": 300
+},
+{
+"eingabe": {
+"brutto": 556,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-12"
+},
+"netto": 556
+},
+{
+"eingabe": {
+"brutto": 4289.06,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-27"
+},
+"netto": 2732.52
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-04-07"
+},
+"netto": 4451.67
+},
+{
+"eingabe": {
+"brutto": 993.06,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-25"
+},
+"netto": 773.21
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-22"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 5369.27,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-24"
+},
+"netto": 3937.55
+},
+{
+"eingabe": {
+"brutto": 11354.97,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-14"
+},
+"netto": 5491.83
+},
+{
+"eingabe": {
+"brutto": 526.23,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-08"
+},
+"netto": 526.23
+},
+{
+"eingabe": {
+"brutto": 11499.34,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-13"
+},
+"netto": 5826.7
+},
+{
+"eingabe": {
+"brutto": 556,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-15"
+},
+"netto": 556
+},
+{
+"eingabe": {
+"brutto": 11802.87,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-08-02"
+},
+"netto": 7788.85
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-19"
+},
+"netto": 2205
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-01"
+},
+"netto": 594.92
+},
+{
+"eingabe": {
+"brutto": 8669.09,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-04"
+},
+"netto": 3750.88
+},
+{
+"eingabe": {
+"brutto": 2896.12,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-10-25"
+},
+"netto": 2896.12
+},
+{
+"eingabe": {
+"brutto": 3437.68,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-26"
+},
+"netto": 1880.86
+},
+{
+"eingabe": {
+"brutto": 9430.3,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-17"
+},
+"netto": 5827.44
+},
+{
+"eingabe": {
+"brutto": 3000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-11-17"
+},
+"netto": 3000
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-06-08"
+},
+"netto": 3974.98
+},
+{
+"eingabe": {
+"brutto": 11522.65,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-14"
+},
+"netto": 6617.65
+},
+{
+"eingabe": {
+"brutto": 6204.77,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-26"
+},
+"netto": 3667.36
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-01"
+},
+"netto": 3900.42
+},
+{
+"eingabe": {
+"brutto": 4938.34,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-12-20"
+},
+"netto": 4938.34
+},
+{
+"eingabe": {
+"brutto": 4801.04,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.953,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-01-02"
+},
+"netto": 4801.04
+},
+{
+"eingabe": {
+"brutto": 556.01,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-04-16"
+},
+"netto": 556.01
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-24"
+},
+"netto": 1482.51
+},
+{
+"eingabe": {
+"brutto": 3447.92,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-10-13"
+},
+"netto": 2924.59
+},
+{
+"eingabe": {
+"brutto": 513.28,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-10"
+},
+"netto": 513.28
+},
+{
+"eingabe": {
+"brutto": 556,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-01-14"
+},
+"netto": 556
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-23"
+},
+"netto": 2080.73
+},
+{
+"eingabe": {
+"brutto": 2500,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-14"
+},
+"netto": 1852.84
+},
+{
+"eingabe": {
+"brutto": 2600.58,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-06-12"
+},
+"netto": 2410.33
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-10-03"
+},
+"netto": 800
+},
+{
+"eingabe": {
+"brutto": 3373.29,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-11"
+},
+"netto": 2357.32
+},
+{
+"eingabe": {
+"brutto": 8611.24,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-04"
+},
+"netto": 4001.11
+},
+{
+"eingabe": {
+"brutto": 699.77,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-04"
+},
+"netto": 594.96
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-13"
+},
+"netto": 2440.73
+},
+{
+"eingabe": {
+"brutto": 5120.29,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-11"
+},
+"netto": 3665.2
+},
+{
+"eingabe": {
+"brutto": 10505.35,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-27"
+},
+"netto": 4529.64
+},
+{
+"eingabe": {
+"brutto": 838.32,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-14"
+},
+"netto": 601.25
+},
+{
+"eingabe": {
+"brutto": 7000,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-06-10"
+},
+"netto": 7000
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-05"
+},
+"netto": 6786.89
+},
+{
+"eingabe": {
+"brutto": 3500,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-09"
+},
+"netto": 1977.17
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-10-01"
+},
+"netto": 3316.92
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-04-25"
+},
+"netto": 9000
+},
+{
+"eingabe": {
+"brutto": 0,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-19"
+},
+"netto": 0
+},
+{
+"eingabe": {
+"brutto": 300,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-16"
+},
+"netto": 300
+},
+{
+"eingabe": {
+"brutto": 6193.4,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-14"
+},
+"netto": 4095.9
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-09"
+},
+"netto": 1482.51
+},
+{
+"eingabe": {
+"brutto": 792.25,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-06-14"
+},
+"netto": 792.25
+},
+{
+"eingabe": {
+"brutto": 9005.89,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-22"
+},
+"netto": 4177.01
+},
+{
+"eingabe": {
+"brutto": 6618.35,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-03"
+},
+"netto": 4627.49
+},
+{
+"eingabe": {
+"brutto": 11898.26,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-12"
+},
+"netto": 5911.79
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-10-24"
+},
+"netto": 6095.38
+},
+{
+"eingabe": {
+"brutto": 3817.7,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-09"
+},
+"netto": 2489.85
+},
+{
+"eingabe": {
+"brutto": 5847.12,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-20"
+},
+"netto": 3480.76
+},
+{
+"eingabe": {
+"brutto": 3112.07,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-06"
+},
+"netto": 2511.71
+},
+{
+"eingabe": {
+"brutto": 1121.47,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-08-05"
+},
+"netto": 1121.47
+},
+{
+"eingabe": {
+"brutto": 6891.74,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-25"
+},
+"netto": 3954.64
+},
+{
+"eingabe": {
+"brutto": 1126.5,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-03-16"
+},
+"netto": 1126.5
+},
+{
+"eingabe": {
+"brutto": 11781.35,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.887,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-16"
+},
+"netto": 6165.9
+},
+{
+"eingabe": {
+"brutto": 7559.31,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-07"
+},
+"netto": 3594.13
+},
+{
+"eingabe": {
+"brutto": 4605.41,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-02"
+},
+"netto": 2449.61
+},
+{
+"eingabe": {
+"brutto": 2000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-08"
+},
+"netto": 1448.59
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-12-01"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 837.31,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-23"
+},
+"netto": 604.91
+},
+{
+"eingabe": {
+"brutto": 300,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-03"
+},
+"netto": 300
+},
+{
+"eingabe": {
+"brutto": 1500,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-09-19"
+},
+"netto": 1200.11
+},
+{
+"eingabe": {
+"brutto": 318.82,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-04-05"
+},
+"netto": 318.82
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-23"
+},
+"netto": 557
+},
+{
+"eingabe": {
+"brutto": 11841.19,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-28"
+},
+"netto": 4773.03
+},
+{
+"eingabe": {
+"brutto": 1738.3,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-04"
+},
+"netto": 1534.55
+},
+{
+"eingabe": {
+"brutto": 10753.03,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-14"
+},
+"netto": 6083.44
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-03-17"
+},
+"netto": 10000
+},
+{
+"eingabe": {
+"brutto": 2795.39,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.995,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-23"
+},
+"netto": 1927.36
+},
+{
+"eingabe": {
+"brutto": 7915.35,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.769,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-08-27"
+},
+"netto": 6271.17
+},
+{
+"eingabe": {
+"brutto": 9752.73,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-13"
+},
+"netto": 6709.51
+},
+{
+"eingabe": {
+"brutto": 5120.6,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-20"
+},
+"netto": 3782.11
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-13"
+},
+"netto": 4431.92
+},
+{
+"eingabe": {
+"brutto": 4910.34,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.972,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-01"
+},
+"netto": 3499.85
+},
+{
+"eingabe": {
+"brutto": 872.3,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-18"
+},
+"netto": 725.67
+},
+{
+"eingabe": {
+"brutto": 9916.53,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-19"
+},
+"netto": 5043.56
+},
+{
+"eingabe": {
+"brutto": 9249.67,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-22"
+},
+"netto": 5376.56
+},
+{
+"eingabe": {
+"brutto": 4341.05,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-04"
+},
+"netto": 2777.6
+},
+{
+"eingabe": {
+"brutto": 517.95,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-12-02"
+},
+"netto": 517.95
+},
+{
+"eingabe": {
+"brutto": 6798.99,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-04-20"
+},
+"netto": 4479.6
+},
+{
+"eingabe": {
+"brutto": 3814.42,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-19"
+},
+"netto": 2859.69
+},
+{
+"eingabe": {
+"brutto": 10419.16,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-08"
+},
+"netto": 4373.1
+},
+{
+"eingabe": {
+"brutto": 9717.58,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-28"
+},
+"netto": 4678.14
+},
+{
+"eingabe": {
+"brutto": 2840.25,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-05-24"
+},
+"netto": 2840.25
+},
+{
+"eingabe": {
+"brutto": 7157.28,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-05"
+},
+"netto": 4693.42
+},
+{
+"eingabe": {
+"brutto": 5025.15,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.787,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-10-16"
+},
+"netto": 4231.4
+},
+{
+"eingabe": {
+"brutto": 5391.56,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-28"
+},
+"netto": 2676.86
+},
+{
+"eingabe": {
+"brutto": 6265.29,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-19"
+},
+"netto": 3642.61
+},
+{
+"eingabe": {
+"brutto": 8450,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-01-21"
+},
+"netto": 8450
+},
+{
+"eingabe": {
+"brutto": 3000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-09-11"
+},
+"netto": 3000
+},
+{
+"eingabe": {
+"brutto": 4370.19,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-27"
+},
+"netto": 2343.95
+},
+{
+"eingabe": {
+"brutto": 240.51,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-14"
+},
+"netto": 240.51
+},
+{
+"eingabe": {
+"brutto": 6253.43,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-02-27"
+},
+"netto": 6253.43
+},
+{
+"eingabe": {
+"brutto": 3500,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-01"
+},
+"netto": 2292.17
+},
+{
+"eingabe": {
+"brutto": 1732.49,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-09"
+},
+"netto": 1376.75
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-21"
+},
+"netto": 4015.06
+},
+{
+"eingabe": {
+"brutto": 1313.2,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-01"
+},
+"netto": 1166.19
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-20"
+},
+"netto": 2626.84
+},
+{
+"eingabe": {
+"brutto": 7000,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-09-15"
+},
+"netto": 5172.33
+},
+{
+"eingabe": {
+"brutto": 5206.1,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-13"
+},
+"netto": 2705.99
+},
+{
+"eingabe": {
+"brutto": 3500,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-18"
+},
+"netto": 2445.17
+},
+{
+"eingabe": {
+"brutto": 6288.15,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-09"
+},
+"netto": 4237.98
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-21"
+},
+"netto": 4660.52
+},
+{
+"eingabe": {
+"brutto": 3500,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-07-08"
+},
+"netto": 2444.84
+},
+{
+"eingabe": {
+"brutto": 6417.79,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-01"
+},
+"netto": 3677.3
+},
+{
+"eingabe": {
+"brutto": 6494.83,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-05-01"
+},
+"netto": 5488.5
+},
+{
+"eingabe": {
+"brutto": 300,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-09-17"
+},
+"netto": 300
+},
+{
+"eingabe": {
+"brutto": 7059.83,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-14"
+},
+"netto": 5234.32
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-10"
+},
+"netto": 2851.18
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-24"
+},
+"netto": 2896.17
+},
+{
+"eingabe": {
+"brutto": 6000,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.975,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-14"
+},
+"netto": 4190.6
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-13"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-19"
+},
+"netto": 2921.69
+},
+{
+"eingabe": {
+"brutto": 2000,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-14"
+},
+"netto": 1488.92
+},
+{
+"eingabe": {
+"brutto": 556.01,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-09"
+},
+"netto": 556.01
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-27"
+},
+"netto": 557
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-25"
+},
+"netto": 3525.5
+},
+{
+"eingabe": {
+"brutto": 8450,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.95,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-11"
+},
+"netto": 5372.76
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-06-14"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 556.01,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-12"
+},
+"netto": 556.01
+},
+{
+"eingabe": {
+"brutto": 4925.99,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-21"
+},
+"netto": 2623.7
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-01"
+},
+"netto": 7807.42
+},
+{
+"eingabe": {
+"brutto": 6411.63,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-12"
+},
+"netto": 3755.53
+},
+{
+"eingabe": {
+"brutto": 3000,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-18"
+},
+"netto": 2072
+},
+{
+"eingabe": {
+"brutto": 7866.02,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-07-13"
+},
+"netto": 6470.52
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-17"
+},
+"netto": 2836.09
+},
+{
+"eingabe": {
+"brutto": 1012.49,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-04"
+},
+"netto": 908.04
+},
+{
+"eingabe": {
+"brutto": 8708.48,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-01-21"
+},
+"netto": 5943.4
+},
+{
+"eingabe": {
+"brutto": 8722.76,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.724,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-12"
+},
+"netto": 5268.58
+},
+{
+"eingabe": {
+"brutto": 1913.46,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.756,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-15"
+},
+"netto": 1438.32
+},
+{
+"eingabe": {
+"brutto": 3035.27,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-12-05"
+},
+"netto": 3035.27
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-25"
+},
+"netto": 726.22
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-18"
+},
+"netto": 4015.06
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-25"
+},
+"netto": 3414.04
+},
+{
+"eingabe": {
+"brutto": 1284.39,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-23"
+},
+"netto": 1036.29
+},
+{
+"eingabe": {
+"brutto": 2758.56,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-11-27"
+},
+"netto": 2758.56
+},
+{
+"eingabe": {
+"brutto": 4491.25,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-05-17"
+},
+"netto": 4491.25
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-18"
+},
+"netto": 478.92
+},
+{
+"eingabe": {
+"brutto": 6693.22,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-10-04"
+},
+"netto": 5068.47
+},
+{
+"eingabe": {
+"brutto": 10591.57,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.757,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-08-22"
+},
+"netto": 7916.91
+},
+{
+"eingabe": {
+"brutto": 8627.33,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-18"
+},
+"netto": 5486.75
+},
+{
+"eingabe": {
+"brutto": 8627.31,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.954,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-21"
+},
+"netto": 4816.4
+},
+{
+"eingabe": {
+"brutto": 7284.57,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.805,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-28"
+},
+"netto": 4373.71
+},
+{
+"eingabe": {
+"brutto": 3500,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-08"
+},
+"netto": 2325.16
+},
+{
+"eingabe": {
+"brutto": 1626.2,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-03"
+},
+"netto": 1111.24
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-06-07"
+},
+"netto": 5000
+},
+{
+"eingabe": {
+"brutto": 10862.74,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-22"
+},
+"netto": 5174.79
+},
+{
+"eingabe": {
+"brutto": 11883.91,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-26"
+},
+"netto": 5649.54
+},
+{
+"eingabe": {
+"brutto": 5718.86,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-08"
+},
+"netto": 3521.32
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-07-27"
+},
+"netto": 1000
+},
+{
+"eingabe": {
+"brutto": 11542.79,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-11"
+},
+"netto": 5540.14
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-14"
+},
+"netto": 2899.07
+},
+{
+"eingabe": {
+"brutto": 612.99,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-08"
+},
+"netto": 495.88
+},
+{
+"eingabe": {
+"brutto": 3094.79,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.772,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-10"
+},
+"netto": 2198.62
+},
+{
+"eingabe": {
+"brutto": 3276.33,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-08-18"
+},
+"netto": 2393.58
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-10"
+},
+"netto": 5357.19
+},
+{
+"eingabe": {
+"brutto": 0,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-28"
+},
+"netto": 0
+},
+{
+"eingabe": {
+"brutto": 9387.53,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-19"
+},
+"netto": 4784.56
+},
+{
+"eingabe": {
+"brutto": 6748.64,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-11"
+},
+"netto": 4695.8
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-22"
+},
+"netto": 1252.6
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.854,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-22"
+},
+"netto": 7462.59
+},
+{
+"eingabe": {
+"brutto": 3914.63,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-04-06"
+},
+"netto": 2781.05
+},
+{
+"eingabe": {
+"brutto": 3363.82,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-10"
+},
+"netto": 2235.59
+},
+{
+"eingabe": {
+"brutto": 3500,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-22"
+},
+"netto": 1934.17
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-18"
+},
+"netto": 724.88
+},
+{
+"eingabe": {
+"brutto": 4990.47,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-05-24"
+},
+"netto": 3461.64
+},
+{
+"eingabe": {
+"brutto": 8450,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-23"
+},
+"netto": 3606.21
+},
+{
+"eingabe": {
+"brutto": 3347.38,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-20"
+},
+"netto": 2544.93
+},
+{
+"eingabe": {
+"brutto": 2450.16,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.9,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-01-15"
+},
+"netto": 2234.01
+},
+{
+"eingabe": {
+"brutto": 7715.94,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-26"
+},
+"netto": 3495.55
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-05-10"
+},
+"netto": 7053.52
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-06"
+},
+"netto": 2992.59
+},
+{
+"eingabe": {
+"brutto": 2147.58,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-21"
+},
+"netto": 1274.59
+},
+{
+"eingabe": {
+"brutto": 11308.32,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-25"
+},
+"netto": 5436.42
+},
+{
+"eingabe": {
+"brutto": 1627.77,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.85,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-13"
+},
+"netto": 1403.32
+},
+{
+"eingabe": {
+"brutto": 11649.42,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-21"
+},
+"netto": 4662.68
+},
+{
+"eingabe": {
+"brutto": 7197.88,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-05-16"
+},
+"netto": 7197.88
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-08-15"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-21"
+},
+"netto": 1268.68
+},
+{
+"eingabe": {
+"brutto": 10588.86,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-06"
+},
+"netto": 6066.3
+},
+{
+"eingabe": {
+"brutto": 3877.56,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-25"
+},
+"netto": 2149.69
+},
+{
+"eingabe": {
+"brutto": 11910.81,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-14"
+},
+"netto": 5915.82
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-04"
+},
+"netto": 4886.64
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-11-21"
+},
+"netto": 4037.22
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-17"
+},
+"netto": 820.21
+},
+{
+"eingabe": {
+"brutto": 6214.71,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-27"
+},
+"netto": 3048.36
+},
+{
+"eingabe": {
+"brutto": 1999.99,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-25"
+},
+"netto": 1204.88
+},
+{
+"eingabe": {
+"brutto": 10444.76,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-24"
+},
+"netto": 6270.2
+},
+{
+"eingabe": {
+"brutto": 2506.82,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.77,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-26"
+},
+"netto": 1831.49
+},
+{
+"eingabe": {
+"brutto": 1246.65,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-09"
+},
+"netto": 1111
+},
+{
+"eingabe": {
+"brutto": 1898.98,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-24"
+},
+"netto": 1672.97
+},
+{
+"eingabe": {
+"brutto": 4634.34,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-04"
+},
+"netto": 2447.47
+},
+{
+"eingabe": {
+"brutto": 2409.88,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-24"
+},
+"netto": 2016.44
+},
+{
+"eingabe": {
+"brutto": 5427.12,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-21"
+},
+"netto": 3498.76
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-14"
+},
+"netto": 3497.67
+},
+{
+"eingabe": {
+"brutto": 6445.96,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-21"
+},
+"netto": 3072.37
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-06"
+},
+"netto": 816.95
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-21"
+},
+"netto": 5224.94
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-23"
+},
+"netto": 4846.74
+},
+{
+"eingabe": {
+"brutto": 6000,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-20"
+},
+"netto": 3371.85
+},
+{
+"eingabe": {
+"brutto": 571.23,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-04"
+},
+"netto": 571.23
+},
+{
+"eingabe": {
+"brutto": 11928.31,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-09-24"
+},
+"netto": 5739.77
+},
+{
+"eingabe": {
+"brutto": 556,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-05-02"
+},
+"netto": 556
+},
+{
+"eingabe": {
+"brutto": 2000,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-26"
+},
+"netto": 1178.51
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-06"
+},
+"netto": 1482.51
+},
+{
+"eingabe": {
+"brutto": 4220,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-12-12"
+},
+"netto": 2845.22
+},
+{
+"eingabe": {
+"brutto": 1500,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-18"
+},
+"netto": 1198.48
+},
+{
+"eingabe": {
+"brutto": 3824.99,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-07-27"
+},
+"netto": 2735.41
+},
+{
+"eingabe": {
+"brutto": 11480.1,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-05"
+},
+"netto": 4549.15
+},
+{
+"eingabe": {
+"brutto": 11987.83,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-07-28"
+},
+"netto": 7964.63
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-04-28"
+},
+"netto": 9237.15
+},
+{
+"eingabe": {
+"brutto": 7476.01,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-11-18"
+},
+"netto": 5363.2
+},
+{
+"eingabe": {
+"brutto": 2377.74,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-15"
+},
+"netto": 1661.83
+},
+{
+"eingabe": {
+"brutto": 3700.78,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-08"
+},
+"netto": 1999.04
+},
+{
+"eingabe": {
+"brutto": 8899.48,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-05-01"
+},
+"netto": 5592.94
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-15"
+},
+"netto": 6869.79
+},
+{
+"eingabe": {
+"brutto": 9889.19,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-07-01"
+},
+"netto": 6163.82
+},
+{
+"eingabe": {
+"brutto": 11330.48,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.732,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-23"
+},
+"netto": 6509.54
+},
+{
+"eingabe": {
+"brutto": 3546.69,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-09"
+},
+"netto": 2341.08
+},
+{
+"eingabe": {
+"brutto": 7418.31,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-04"
+},
+"netto": 4732.24
+},
+{
+"eingabe": {
+"brutto": 212.92,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-09-02"
+},
+"netto": 212.92
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-05"
+},
+"netto": 4401.1
+},
+{
+"eingabe": {
+"brutto": 9278.41,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-05-20"
+},
+"netto": 9278.41
+},
+{
+"eingabe": {
+"brutto": 9789.69,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.762,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-24"
+},
+"netto": 5636.52
+},
+{
+"eingabe": {
+"brutto": 2000,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-03"
+},
+"netto": 1226.3
+},
+{
+"eingabe": {
+"brutto": 11477.19,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-27"
+},
+"netto": 5499.42
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-12-21"
+},
+"netto": 9000
+},
+{
+"eingabe": {
+"brutto": 556.01,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-13"
+},
+"netto": 556.01
+},
+{
+"eingabe": {
+"brutto": 1615.95,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.972,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-23"
+},
+"netto": 1258.56
+},
+{
+"eingabe": {
+"brutto": 5671.87,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-17"
+},
+"netto": 3985.34
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-21"
+},
+"netto": 3754.45
+},
+{
+"eingabe": {
+"brutto": 6461.58,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-11-18"
+},
+"netto": 6461.58
+},
+{
+"eingabe": {
+"brutto": 0,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-24"
+},
+"netto": 0
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-03-14"
+},
+"netto": 1243.78
+},
+{
+"eingabe": {
+"brutto": 9765.82,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-20"
+},
+"netto": 4319.85
+},
+{
+"eingabe": {
+"brutto": 9465.02,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-19"
+},
+"netto": 4849.42
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-09-11"
+},
+"netto": 591.01
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-05"
+},
+"netto": 670.89
+},
+{
+"eingabe": {
+"brutto": 9754.42,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.811,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-09-22"
+},
+"netto": 7372.54
+},
+{
+"eingabe": {
+"brutto": 2135.34,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-22"
+},
+"netto": 1550.17
+},
+{
+"eingabe": {
+"brutto": 10430.91,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-02"
+},
+"netto": 6097.3
+},
+{
+"eingabe": {
+"brutto": 1577.84,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-05"
+},
+"netto": 1395.79
+},
+{
+"eingabe": {
+"brutto": 7441.7,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-11-25"
+},
+"netto": 4793.78
+},
+{
+"eingabe": {
+"brutto": 5146.59,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-16"
+},
+"netto": 3217.73
+},
+{
+"eingabe": {
+"brutto": 9967,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-08-09"
+},
+"netto": 9967
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.89,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-05-20"
+},
+"netto": 820.21
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-24"
+},
+"netto": 3402
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-21"
+},
+"netto": 6234.07
+},
+{
+"eingabe": {
+"brutto": 6868.43,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-09-20"
+},
+"netto": 3995.56
+},
+{
+"eingabe": {
+"brutto": 1999.99,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-03"
+},
+"netto": 1243.76
+},
+{
+"eingabe": {
+"brutto": 467.43,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-06"
+},
+"netto": 467.43
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-09"
+},
+"netto": 5808.22
+},
+{
+"eingabe": {
+"brutto": 7762.57,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-05-02"
+},
+"netto": 7762.57
+},
+{
+"eingabe": {
+"brutto": 8006.67,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-05"
+},
+"netto": 3645.58
+},
+{
+"eingabe": {
+"brutto": 8427.42,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-17"
+},
+"netto": 3815.78
+},
+{
+"eingabe": {
+"brutto": 7640.72,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-23"
+},
+"netto": 4311.92
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-05-16"
+},
+"netto": 800
+},
+{
+"eingabe": {
+"brutto": 3810.02,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-27"
+},
+"netto": 2802.42
+},
+{
+"eingabe": {
+"brutto": 10913.26,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.905,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-04-05"
+},
+"netto": 7748.18
+},
+{
+"eingabe": {
+"brutto": 3113.07,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-09-24"
+},
+"netto": 2407.67
+},
+{
+"eingabe": {
+"brutto": 7478.47,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-12-09"
+},
+"netto": 7478.47
+},
+{
+"eingabe": {
+"brutto": 9000,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-22"
+},
+"netto": 5516.17
+},
+{
+"eingabe": {
+"brutto": 1847.49,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-20"
+},
+"netto": 1168.71
+},
+{
+"eingabe": {
+"brutto": 2627.54,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-09-28"
+},
+"netto": 1832.32
+},
+{
+"eingabe": {
+"brutto": 5000.6,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-23"
+},
+"netto": 3276.14
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.862,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-20"
+},
+"netto": 3232.17
+},
+{
+"eingabe": {
+"brutto": 1558.93,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-10-14"
+},
+"netto": 1514.27
+},
+{
+"eingabe": {
+"brutto": 2511.62,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-25"
+},
+"netto": 2009.23
+},
+{
+"eingabe": {
+"brutto": 11741.6,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-07-21"
+},
+"netto": 11741.6
+},
+{
+"eingabe": {
+"brutto": 556.01,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-17"
+},
+"netto": 416.91
+},
+{
+"eingabe": {
+"brutto": 2000.01,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-27"
+},
+"netto": 1580.01
+},
+{
+"eingabe": {
+"brutto": 4500,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.741,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-06-03"
+},
+"netto": 3879.66
+},
+{
+"eingabe": {
+"brutto": 1000,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-25"
+},
+"netto": 820.21
+},
+{
+"eingabe": {
+"brutto": 6000,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-18"
+},
+"netto": 3713.75
+},
+{
+"eingabe": {
+"brutto": 9657.92,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-19"
+},
+"netto": 5196.79
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.968,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-04-05"
+},
+"netto": 557
+},
+{
+"eingabe": {
+"brutto": 2380.85,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-08"
+},
+"netto": 2015.65
+},
+{
+"eingabe": {
+"brutto": 2927.87,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-28"
+},
+"netto": 2276.36
+},
+{
+"eingabe": {
+"brutto": 2942.29,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-12-09"
+},
+"netto": 2111.08
+},
+{
+"eingabe": {
+"brutto": 9154.51,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.775,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-01-13"
+},
+"netto": 7046.84
+},
+{
+"eingabe": {
+"brutto": 10372.5,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-12-22"
+},
+"netto": 6397.36
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-05"
+},
+"netto": 8910.09
+},
+{
+"eingabe": {
+"brutto": 1500,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-21"
+},
+"netto": 1178.48
+},
+{
+"eingabe": {
+"brutto": 9788.53,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-21"
+},
+"netto": 5006.14
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-10-20"
+},
+"netto": 557
+},
+{
+"eingabe": {
+"brutto": 9962.04,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-02"
+},
+"netto": 5127.27
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-22"
+},
+"netto": 591.01
+},
+{
+"eingabe": {
+"brutto": 6324.16,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-20"
+},
+"netto": 3089.14
+},
+{
+"eingabe": {
+"brutto": 6549.54,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-24"
+},
+"netto": 3307.86
+},
+{
+"eingabe": {
+"brutto": 4000,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-01-05"
+},
+"netto": 4000
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-02-22"
+},
+"netto": 4861.55
+},
+{
+"eingabe": {
+"brutto": 5018.42,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-17"
+},
+"netto": 2665.47
+},
+{
+"eingabe": {
+"brutto": 10634.32,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-08-16"
+},
+"netto": 10634.32
+},
+{
+"eingabe": {
+"brutto": 799.91,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-08"
+},
+"netto": 668.19
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-09"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 0,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-13"
+},
+"netto": 0
+},
+{
+"eingabe": {
+"brutto": 300,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-24"
+},
+"netto": 300
+},
+{
+"eingabe": {
+"brutto": 5938.52,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-08-18"
+},
+"netto": 3985.97
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-28"
+},
+"netto": 3495.87
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-07-14"
+},
+"netto": 4449.92
+},
+{
+"eingabe": {
+"brutto": 10154.99,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-05-03"
+},
+"netto": 5031.88
+},
+{
+"eingabe": {
+"brutto": 5000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-17"
+},
+"netto": 2645.92
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-18"
+},
+"netto": 557
+},
+{
+"eingabe": {
+"brutto": 556,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-04"
+},
+"netto": 556
+},
+{
+"eingabe": {
+"brutto": 4499.82,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-01-04"
+},
+"netto": 3008.53
+},
+{
+"eingabe": {
+"brutto": 6913.48,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-14"
+},
+"netto": 4049.32
+},
+{
+"eingabe": {
+"brutto": 6149.21,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-21"
+},
+"netto": 3112.63
+},
+{
+"eingabe": {
+"brutto": 9175.43,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-01"
+},
+"netto": 4182.31
+},
+{
+"eingabe": {
+"brutto": 3497.72,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-13"
+},
+"netto": 2649.04
+},
+{
+"eingabe": {
+"brutto": 6909.31,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.762,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-19"
+},
+"netto": 4246
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-01-12"
+},
+"netto": 9237.15
+},
+{
+"eingabe": {
+"brutto": 932.96,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-10-16"
+},
+"netto": 769.28
+},
+{
+"eingabe": {
+"brutto": 1736.34,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.743,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-27"
+},
+"netto": 1347.38
+},
+{
+"eingabe": {
+"brutto": 1287.01,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 1.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.773,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-02-27"
+},
+"netto": 1284.95
+},
+{
+"eingabe": {
+"brutto": 10938.56,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-06-14"
+},
+"netto": 6419.8
+},
+{
+"eingabe": {
+"brutto": 4061.9,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-11"
+},
+"netto": 2722.63
+},
+{
+"eingabe": {
+"brutto": 4275.58,
+"stkl": "IVMitFaktor",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.967,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-28"
+},
+"netto": 2750.06
+},
+{
+"eingabe": {
+"brutto": 4209.78,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-09-21"
+},
+"netto": 3463.12
+},
+{
+"eingabe": {
+"brutto": 5828.2,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-05-18"
+},
+"netto": 5828.2
+},
+{
+"eingabe": {
+"brutto": 557,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-08"
+},
+"netto": 478.92
+},
+{
+"eingabe": {
+"brutto": 800,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-12-05"
+},
+"netto": 709.55
+},
+{
+"eingabe": {
+"brutto": 388.03,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-01-26"
+},
+"netto": 388.03
+},
+{
+"eingabe": {
+"brutto": 8500,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-11"
+},
+"netto": 4667.33
+},
+{
+"eingabe": {
+"brutto": 5811.68,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-07-18"
+},
+"netto": 5811.68
+},
+{
+"eingabe": {
+"brutto": 7000,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-08-18"
+},
+"netto": 7000
+},
+{
+"eingabe": {
+"brutto": 2155.68,
+"stkl": "II",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-14"
+},
+"netto": 1840.5
+},
+{
+"eingabe": {
+"brutto": 4064.48,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-07-17"
+},
+"netto": 2651.78
+},
+{
+"eingabe": {
+"brutto": 10801.54,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-27"
+},
+"netto": 5436.56
+},
+{
+"eingabe": {
+"brutto": 4878.91,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-06-12"
+},
+"netto": 3533.86
+},
+{
+"eingabe": {
+"brutto": 5698.44,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-13"
+},
+"netto": 3849.6
+},
+{
+"eingabe": {
+"brutto": 100,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-05-25"
+},
+"netto": 100
+},
+{
+"eingabe": {
+"brutto": 4996.08,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-03-09"
+},
+"netto": 3538.24
+},
+{
+"eingabe": {
+"brutto": 4162.02,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-11-14"
+},
+"netto": 2223.5
+},
+{
+"eingabe": {
+"brutto": 4142.21,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2027-04-07"
+},
+"netto": 4142.21
+},
+{
+"eingabe": {
+"brutto": 8020.05,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-28"
+},
+"netto": 5070.01
+},
+{
+"eingabe": {
+"brutto": 5812.5,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2027-02-07"
+},
+"netto": 4583.34
+},
+{
+"eingabe": {
+"brutto": 9150.89,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-10-06"
+},
+"netto": 3819.49
+},
+{
+"eingabe": {
+"brutto": 1732.02,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-08-14"
+},
+"netto": 1375.52
+},
+{
+"eingabe": {
+"brutto": 5769.39,
+"stkl": "V",
+"kirchensteuer": true,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-02-10"
+},
+"netto": 2880.77
+},
+{
+"eingabe": {
+"brutto": 10922.31,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2026-11-18"
+},
+"netto": 10922.31
+},
+{
+"eingabe": {
+"brutto": 15000,
+"stkl": "III",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-07-09"
+},
+"netto": 7462.78
+},
+{
+"eingabe": {
+"brutto": 1999.99,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-07-22"
+},
+"netto": 1232.66
+},
+{
+"eingabe": {
+"brutto": 6378.39,
+"stkl": "II",
+"kirchensteuer": true,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-04-18"
+},
+"netto": 3913.62
+},
+{
+"eingabe": {
+"brutto": 4009.03,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.846,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-09-04"
+},
+"netto": 3076.12
+},
+{
+"eingabe": {
+"brutto": 10000,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-10-20"
+},
+"netto": 4499.57
+},
+{
+"eingabe": {
+"brutto": 11785.72,
+"stkl": "I",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-28"
+},
+"netto": 5690.34
+},
+{
+"eingabe": {
+"brutto": 6434.14,
+"stkl": "VI",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MINI",
+"geburt": "2025-04-28"
+},
+"netto": 6434.14
+},
+{
+"eingabe": {
+"brutto": 4533.4,
+"stkl": "I",
+"kirchensteuer": true,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2025-08-26"
+},
+"netto": 3617.83
+},
+{
+"eingabe": {
+"brutto": 556.01,
+"stkl": "IV",
+"kirchensteuer": true,
+"kfb": 0.5,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_OHNE_SOZI",
+"geburt": "2026-07-24"
+},
+"netto": 556.01
+},
+{
+"eingabe": {
+"brutto": 8635.71,
+"stkl": "V",
+"kirchensteuer": false,
+"kfb": 2,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-06-19"
+},
+"netto": 3932.03
+},
+{
+"eingabe": {
+"brutto": 6319.29,
+"stkl": "III",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "NICHT_GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-08-02"
+},
+"netto": 4823.32
+},
+{
+"eingabe": {
+"brutto": 8057.86,
+"stkl": "VI",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2025-04-10"
+},
+"netto": 3697.56
+},
+{
+"eingabe": {
+"brutto": 5522.44,
+"stkl": "IVMitFaktor",
+"kirchensteuer": false,
+"kfb": 1,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 0.807,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2027-08-22"
+},
+"netto": 3604.56
+},
+{
+"eingabe": {
+"brutto": 4525.12,
+"stkl": "IV",
+"kirchensteuer": false,
+"kfb": 0,
+"kasse": "GESETZLICH_PFLICHTVERSICHERT",
+"rente": "KEINE_GESETZLICHE_RENTEN_VERSICHERUNG",
+"splitting": 1,
+"et_vor": "JA_NICHT_SELBST_MIT_SOZI",
+"geburt": "2026-04-03"
+},
+"netto": 2896.59
+}
+]
