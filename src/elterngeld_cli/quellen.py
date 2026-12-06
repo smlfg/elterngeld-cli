@@ -11,7 +11,7 @@ from dataclasses import dataclass
 from typing import Any
 
 STANDARD_BASIS_URL = "https://www.gesetze-im-internet.de"
-STAND = "2026-12-06"
+STAND = "gesetze-im-internet.de, abgerufen 2026-12-06"
 
 
 @dataclass(frozen=True)
