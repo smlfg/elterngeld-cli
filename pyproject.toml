@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elterngeld-cli"
+version = "0.1.0"
+description = "Elterngeld nach dem BEEG im Terminal berechnen und planen"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "EUPL-1.2" }
+authors = [{ name = "smlfg" }]
+keywords = ["elterngeld", "beeg", "cli", "deutschland"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: European Union Public Licence 1.2 (EUPL 1.2)",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.scripts]
+elterngeld = "elterngeld_cli.cli:entrypoint"
+
+[tool.setuptools.packages.find]
+where = ["src"]
