@@ -343,7 +343,7 @@ def berechne(
     if status in (MIT_SOZI, OHNE_SOZI, MINI):
         ek_vor = max(ek_vor - werbekostenpauschale(geburt), 0.0)
     z_basis = berechne_basiselterngeld(ek_vor)
-    z_rate = auf_cent(bestimmte_ersatzrate(ek_vor))
+    z_rate = auf_promille(bestimmte_ersatzrate(ek_vor))
 
     if status == NEIN:
         basisbetrag = 300.0
