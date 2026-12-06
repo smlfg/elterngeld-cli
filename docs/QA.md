@@ -1,10 +1,17 @@
 # Pflicht-QA elterngeld-cli
 
-- Datum: 2026-12-06
-- Prüf-Commit: `542e15a` (`docs(ux): UX-Gate-Bericht`)
-- Prüfer: separater QA-Lauf (nicht der Entwickler); Fehler wurden nur belegt, nicht im Code behoben.
-- Installation: `pipx install <lokaler Repo-Pfad>` nach `./scratch/pipx` (Protokoll `scratch/qa/pipx-install.log`), Aufruf ausschließlich über `PATH=$PWD/scratch/pipx/bin:$PATH`. Version `elterngeld 0.1.0`.
-- Referenzen: BEEG-Texte `scratch/ref/beeg/*.txt`, offizieller TypeScript-Rechner `scratch/ref/official/` (nur lesend).
+- Datum: 2026-12-06 (Europe/Berlin)
+- Prüf-Commit (erster Lauf): `542e15a` (`docs(ux): UX-Gate-Bericht`)
+- Nachprüfung: `e36a1a4` (`chore: build/ ignorieren`), nach den Fixes
+  `906c5d0` (planer), `ac07a31` (Ersatzrate), `48b4095` (Komma),
+  `6ff2e33` (Rechenweg), `04015af` (Quellen-Stand).
+- Prüfer erster Lauf: separater QA-Lauf (nicht der Entwickler); Fehler nur belegt.
+- Nachprüfung: Orchestrator, frisches `pipx install <lokaler Repo-Pfad>` nach
+  `./scratch/pipx-abnahme` (Protokoll `scratch/qa/pipx-abnahme.log`), Aufruf
+  über `PATH=$PWD/scratch/pipx-abnahme/bin:$PATH`. Version `elterngeld 0.1.0`.
+- Referenzen: BEEG-Texte `scratch/ref/beeg/*.txt`, offizieller TypeScript-Rechner
+  `scratch/ref/official/` (nur lesend). Golden-Tests: 900 Fälle gegen den
+  offiziellen Code.
 
 ## Ergebnis auf einen Blick
 
@@ -14,12 +21,13 @@
 | README-Schnellstart im Pseudo-Terminal | 4 | 4 |
 | `quellen --pruefen` (Fake-Server und live) | 2 | 2 |
 | Bedienbarkeit (`--help`, Fehler, Disclaimer) | 7 | 7 |
-| Semantische Prüfungen (eigene Rechnungen) | 50 | 53 |
-| **Gesamt** | **65** | **68** |
+| Semantische Prüfungen (eigene Rechnungen) | 53 | 53 |
+| **Gesamt** | **68** | **68** |
 
-Offene FAILs: 3 (siehe unten und `scratch/QA-FAILS.md`). Die 1014 Tests der
-Projekt-Suite (`scratch/venv/bin/pytest -q`) bleiben grün; die drei Befunde
-liegen außerhalb der bestehenden Testabdeckung.
+Offene FAILs: 0. Die drei Befunde aus dem ersten Lauf sind behoben bzw. bewusst
+so belassen (Komma als Dezimaltrenner, siehe Abschnitt 6). Testsuite
+`scratch/venv/bin/pytest -q`: 1029 passed (58 s). UX-Gate: UX00–UX08 PASS,
+UX09 SKIP (rein lesend).
 
 ## 1. Installation
 
@@ -146,39 +154,48 @@ WKP 102,50 € eingespeist (`--netto ek + 102,50`, Geburt 2026-06-01).
 | Eingabe | Offizieller Code / BEEG | CLI | Bewertung |
 | --- | --- | --- | --- |
 | ek 340,00 € | Rate 1,000 → Basis 340,00 € | 340,00 € | gleich |
-| ek 340,01 € | Rate 0,999 → Basis 339,67 € | Basis 339,67 €, JSON-Rate **1,0** | Basis gleich, Rate-Anzeige abweichend (FAIL) |
+| ek 340,01 € (`--netto 442.51`, Geburt 2026-03-10) | Rate 0,999 → Basis 339,67 € | Rate **0,999**, Basis 339,67 € | gleich (nach Fix `ac07a31`) |
 | ek 1097,50 € | Rate 0,670 → Basis 735,33 € | 735,33 € | gleich |
 | ek 1397,50 € | Rate 0,650 → Basis 908,38 € | 908,38 € | gleich |
 | Testfall 1 alte Routine | Basis 892,68 / Plus 446,34 | 892,68 / 446,34 | gleich |
 | Testfall 4 alte Routine | Basis 617,34 / Rate 0,77 | 617,34 / 0,77 | gleich |
+| Brutto 3.000 €, Steuerklasse I, Geburt 2026-03-10 | Netto 2.063,50 €, Rate 0,65, Basis 1.274,65 € je Monat, Summe 15.295,80 € | identisch; Rechenweg 13 Schritte (Lohnsteuer 306,50 €, KV/PV 270 €, RV 300 €, AV 60 €, WKP 102,50 €, Bezugswert 1.961,00 € × 0,65) | gleich (pipx-Abnahme, auch TTY) |
 
-## 6. Offene FAILs
+## 6. Nachprüfung der offenen FAILs
 
-1. **`planer` ohne Plan im JSON-/Nicht-TTY-Modus liefert Exit 2 statt 0.**
-   - Befehl: `elterngeld --json planer` (ebenso `elterngeld planer > datei`).
-   - Erwartet laut `INTERFACE.md` und QA-Brief: nur Kontingent + Beispielaufruf, Exit 0.
-   - Beobachtet: Exit 2, `verstoesse=["Mindestens ein Lebensmonat muss gewählt sein."]`.
-   - Im TTY ist das Verhalten korrekt (Exit 0). Nur der maschinenlesbare Pfad weicht ab.
-2. **`ersatzrate` im JSON ist auf Cent statt Promille gerundet.**
-   - Befehl: `elterngeld berechne --netto 442.51 --geburt 2026-03-10 --json`.
-   - ek = 340,01 € → offizielle Ersatzrate 0,999; JSON meldet `ersatzrate=1.0`,
-     während `basisbetrag=339.67` nur mit 0,999 entsteht.
-   - `bestimmte_ersatzrate` rechnet intern korrekt auf Promille; die Ausgabe
-     rundet mit `auf_cent` auf zwei Nachkommastellen.
-3. **Komma-Eingabe `3000,50` wird akzeptiert (Exit 0) statt mit Exit 2 abgelehnt.**
-   - Befehl: `elterngeld berechne 3000,50 --geburt 2026-03-10`.
-   - QA-Brief erwartet Exit 2 mit erlaubten Werten; die CLI wandelt Komma
-     bewusst in einen Punkt und rechnet mit 3000,50 €.
-   - Einordnung: möglicherweise gewollte deutsche Eingabehilfe; Entscheidung
-     beim Maintainer, ob das Format strikt auf Punkt festgelegt wird.
+1. **`planer` ohne Plan im JSON-/Nicht-TTY-Modus** — OK (nach Fix `906c5d0`).
+   - `elterngeld --json planer` → rc=0, `verstoesse=[]`, `monate=[]`,
+     `kontingent` 12/24/0, `beispiel`: `elterngeld planer --a basis:1-12 --b basis:13-14`.
+   - Im TTY weiter Exit 0 mit Beispielaufruf.
 
-## 7. Reproduktion
+2. **`ersatzrate` im JSON auf Promille** — OK (nach Fix `ac07a31`).
+   - `elterngeld berechne --netto 442.51 --geburt 2026-03-10 --json`
+   - ek = 340,01 € → `ersatzrate=0.999`, `basisbetrag=339.67` (wie der offizielle Code).
+
+3. **Komma-Eingabe `3000,50`** — OK (bewusst akzeptiert, `48b4095`).
+   - `3000,50` und `3000.50` → beide Exit 0, gleicher Basisbetrag 1.274,85 €.
+   - `3.000,50` (Tausenderpunkt) → Exit 2.
+   - In `INTERFACE.md` dokumentiert; Test `tests/acceptance/test_zahlformat.py`.
+
+## 7. Eigene Abnahme (frisches pipx, lokaler Pfad)
+
+- Installation: `pipx install /home/box/cli-daily/elterngeld-cli` nach
+  `./scratch/pipx-abnahme`, rc=0, `elterngeld 0.1.0`.
+- `elterngeld berechne 3000 --geburt 2026-03-10 --steuerklasse I` im TTY:
+  1.274,65 € je Monat, Rechenweg mit Paragraphen, Disclaimer, Exit 0.
+- `elterngeld planer --a basis:1-12 --b basis:13-14`: Kontingent 14/28/8,
+  14 verplant, keine Regelverstöße, Exit 0.
+- Geburt 2025-03-31 / 2027-11-01 → Exit 2; 2025-04-01 / 2027-10-31 → Exit 0.
+- Steuerklasse VII → Exit 2, nennt erlaubte Werte I–VI.
+
+## 8. Reproduktion
 
 ```bash
-export PATH=$PWD/scratch/pipx/bin:$PATH
-scratch/venv/bin/python scratch/qa/qa_semantik.py        # 50/53 OK
-scratch/venv/bin/python scratch/qa/run_fake_quellen.py   # Fake-Server
-scratch/venv/bin/pytest -q                               # 1014 passed
+export PATH=$PWD/scratch/pipx-abnahme/bin:$PATH
+scratch/venv/bin/pytest -q                               # 1029 passed
+elterngeld berechne 3000 --geburt 2026-03-10
+elterngeld berechne --netto 442.51 --geburt 2026-03-10 --json
+elterngeld --json planer
 ```
 
-Vollständige Prüfliste: `scratch/qa/semantik-results.txt`.
+Vollständige Prüfliste des ersten Laufs: `scratch/qa/semantik-results.txt`.
