@@ -1,34 +1,68 @@
-# cli-mcp-template
-Project template for CLIs and MCP servers with the shared test suite
+# elterngeld-cli
 
-> **Hinweis:** Die Fabrik, die aus dieser Vorlage Werkzeuge baut (Workflow, UX-Gate, Pipeline), liegt jetzt in [smlfg/software-factory](https://github.com/smlfg/software-factory). Die Vorlage selbst bleibt vorerst hier.
+Elterngeld nach dem BEEG im Terminal berechnen und planen: offline, ohne Login
+und mit `--json` für Agenten. Die Rechenlogik folgt dem offiziellen
+Elterngeldrechner; die Rechtsgrundlagen stehen im BEEG.
 
-## Schritt 0: UX-Spec zuerst
+## Schnellstart
 
-Der komplette Ablauf steht in [agent-learnings/WORKFLOW.md](https://github.com/smlfg/agent-learnings/blob/main/WORKFLOW.md).
+```bash
+pipx install git+https://github.com/smlfg/elterngeld-cli
+elterngeld berechne 3000 --geburt 2026-03-10
+elterngeld planer --a basis:1-12 --b basis:13-14
+elterngeld quellen --pruefen
+```
 
-1. Vor jeder Codezeile `docs/UX.md` ausfüllen (Vorlage liegt hier): die 3 wichtigsten Nutzer-Aufgaben als abtippbare Terminal-Sitzungen (pipx-Installation, `<tool> login`, Suche per Name, schreibende Aktion bis zur letzten Seite mit `[j/N]`), dazu alle live erkundeten Formularschritte und Fixtures unter `tests/fixtures/ux/`.
-2. Spec prüfen: `python3 tests/harness/ux_spec.py docs/UX.md`
-3. Gate nach dem Bau (beide müssen grün sein, sonst ist der Build nicht fertig):
-   - `python3 tests/harness/ux_check.py .` (UX-Lint UX01–UX08)
-   - `python3 tests/harness/ux_session.py .` (spielt die Sitzungen im Pseudo-Terminal gegen einen Fake-Server durch und prüft, dass ALLE Formularschritte gesendet werden)
+Der erste Befehl berechnet Basiselterngeld für 3.000 € Bruttomonatseinkommen
+und ein Kind. Der Planer zeigt das Kontingent für zwei Elternteile, und
+`quellen --pruefen` vergleicht die hinterlegten BEEG-Werte mit den
+Gesetzesseiten. Ohne `--geburt` gilt das heutige Datum; für reproduzierbare
+Ausgaben kann `ELTERNGELD_HEUTE=2026-12-06` gesetzt werden. `quellen --pruefen`
+ist der einzige Befehl mit Netzwerkzugriff und respektiert
+`ELTERNGELD_BASE_URL`.
 
-`tests/harness/` wird unverändert aus agent-learnings übernommen.
+## Befehle
 
-## Pflichtregel: Bedienbarkeit für Menschen
+| Befehl | Zweck |
+| --- | --- |
+| `elterngeld netto BRUTTO` | Brutto → Netto und Bemessungsnetto nach Steuerklasse, Kindern und Erwerbsart |
+| `elterngeld berechne BRUTTO` | Basiselterngeld, Elterngeld Plus, Geschwisterbonus und Mehrlingszuschlag je Lebensmonat |
+| `elterngeld planer` | Monatsplan für ein oder zwei Elternteile prüfen und Kontingent anzeigen |
+| `elterngeld anspruch` | Anspruchsdauer und Partnermonate nach § 4 BEEG |
+| `elterngeld quellen [--pruefen]` | Quellen und hinterlegte Werte anzeigen bzw. gegen das Gesetz prüfen |
 
-Jede CLI muss für Menschen bedienbar sein: `login`-Kommando statt nur Env, Namen statt IDs, interaktive Bestätigung im TTY, `--confirm` nur für Agenten, README-Schnellstart.
+Globale Optionen wie `--json`, `--help` und `--version` funktionieren vor und
+nach dem Unterkommando. Fehler nennen den nächsten Schritt und beenden den
+Prozess mit einem eigenen Exit-Code (0 ok, 1 Quelle/ nicht gefunden, 2
+Eingabe, 3 Netz). Ausgaben mit Beträgen sind deutsch formatiert
+(`1.274,65 €`), `--json` liefert maschinenlesbare Daten.
 
-- `login` fragt im Terminal interaktiv (Passwort per getpass) und speichert im Schlüsselbund oder in einer Config-Datei mit 0600; dazu `logout` und `whoami`/`status` ohne Passwort-Ausgabe. Env-Variablen überschreiben die Config (für Agenten).
-- Namen/Freitext positional (`tool book volleyball`, `tool search fahrrad`); mehrere Treffer → nummerierte Auswahl im TTY, ohne TTY Liste + Exit Usage.
-- Schreibende Aktionen: im TTY „… verbindlich? [j/N]“; `--confirm`/`--yes` nur für Agenten; ohne TTY und ohne Flag kein Request.
-- Terminal-Ausgabe lesbar; JSON mit `--json` oder wenn stdout kein Terminal ist.
-- Fehler nennen den nächsten Schritt, keine Tracebacks bei EOF/Strg+C/fehlender optionaler Abhängigkeit.
-- README beginnt mit „Schnellstart“: `pipx install git+https://github.com/smlfg/<repo>`, Login, ein typischer Befehl.
+## Rechenmodell
 
-### Pflicht-QA-Prüfpunkt „Bedienbarkeit für Menschen“
+- Lohnsteuer nach dem BMF-Programmablaufplan des Lohnsteuerjahres
+  (Geburtsjahr − 1), Soli und Kirchensteuer mit Kinderfreibetrag.
+- Sozialversicherung inklusive Übergangsbereich und Minijob-Sonderfall.
+- Werbekostenpauschale nach BEEG-Richtlinien (102,50 €/Monat ab Geburten 2025).
+- Ersatzrate 67–100 % nach § 2 BEEG, Mindestbetrag 300 €, Höchstbetrag
+  1.800 €; Elterngeld Plus höchstens die Hälfte und mindestens 150 €.
+- Geschwisterbonus, Mehrlingszuschlag, Teilzeit nach der Geburt und
+  Partnerschaftsbonus nach §§ 2a, 4a und 4b BEEG.
 
-1. Frisch per `pipx install git+…` installieren, Befehl direkt im PATH aufrufen.
-2. Haupt-Use-Case nur mit `--help` im Pseudo-Terminal (`script -qc "…" /dev/null`) durchspielen: `login` interaktiv, Suche per Name, Bestätigungsfrage mit „N“ → nichts gesendet.
-3. Ohne Login: Fehlermeldung nennt `tool login`.
-4. FAIL, wenn eine Kernaktion nur über Env-Variablen, interne IDs oder `--confirm` erreichbar ist.
+Unterstützt werden Geburten vom 01.04.2025 bis 31.10.2027. Frühere Geburten
+und die noch nicht beschlossene Reform für Geburten ab 01.11.2027 lehnt das
+Tool mit Exit 2 und einer Erklärung ab. Keine Beratung: verbindlich entscheidet
+die zuständige Elterngeldstelle.
+
+## Tests und Lizenz
+
+Die UX-Spec steht in [`docs/UX.md`](docs/UX.md), die Referenzfälle liegen unter
+`tests/fixtures/golden/`. Die Harness wird unverändert übernommen:
+
+```bash
+python3 tests/harness/ux_check.py .
+python3 tests/harness/ux_session.py .
+```
+
+Lizenz: EUPL-1.2. Die Rechenlogik ist eine portsierte Nachbildung des
+offiziellen Elterngeldrechners (EUPL-1.2); die BEEG-Texte stammen von
+gesetze-im-internet.de. Details in [`NOTICE.md`](NOTICE.md).

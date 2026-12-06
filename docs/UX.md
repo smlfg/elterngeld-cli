@@ -1,92 +1,124 @@
-# UX-Spec: kurstool
+# UX-Spec: elterngeld
 
-Diese Datei ist die Vorlage für `docs/UX.md` in jedem neuen Repo. Sie wird vor der ersten Codezeile ausgefüllt. Alle Befehle sind so abtippbar, wie ein Mensch sie im Terminal eingibt. Beispielwerte (Tool `kurstool`, Kursnummern, Mails auf `.invalid`) werden durch die echten Werte des Projekts ersetzt.
-
-Ablauf beim Ausfüllen:
-
-1. Website live öffnen und die drei wichtigsten Aufgaben eines Menschen heraussuchen.
-2. Jede Aufgabe als Sitzung mitschreiben: Befehl, Eingabe, erwartete Ausgabe.
-3. Lesende Routen und alle Formularschritte der schreibenden Aktion ergänzen.
-4. Fixtures unter `tests/fixtures/ux/` ablegen.
-5. `python tests/harness/ux_check.py --spec-only` laufen lassen; erst bei grünem UX01 weiterbauen.
+Diese Spec beschreibt die wichtigsten Aufgaben eines Menschen mit `elterngeld`.
+Alle Befehle sind so abtippbar, wie sie im Terminal eingegeben werden. Das Tool
+rechnet offline nach dem BEEG; ein Login gibt es nicht, und es werden keine
+Daten geschrieben. Netz wird nur bei `elterngeld quellen --pruefen` gelesen.
+Beispielwerte sind synthetisch, Namen und Adressen kommen nicht vor.
 
 ## Meta
 
-Das Meta-Objekt benennt den Befehlsnamen im PATH, den Installationsbefehl und alle Umgebungsvariablen. `base_url_env` ist Pflicht, sobald es Routen oder Formsteps gibt. `credential_env` führt dazu, dass das Tool einen `login`-Befehl haben muss.
+Der Befehl `elterngeld` landet nach der Installation im PATH.
+`ELTERNGELD_BASE_URL` überschreibt die Basis-URL nur für
+`quellen --pruefen` (Fake-Server, Standard
+`https://www.gesetze-im-internet.de`). `ELTERNGELD_HEUTE` setzt das heutige
+Datum für deterministische Tests; ohne die Variable gilt das echte Datum.
 
 ```ux-meta
-{"tool": "kurstool",
- "install": "pipx install git+https://github.com/smlfg/kurstool-cli",
- "base_url_env": "KURSTOOL_BASE_URL",
- "env": {"KURSTOOL_STATUSGRUPPE": "studierende"},
- "credential_env": ["KURSTOOL_LOGIN_USER", "KURSTOOL_LOGIN_PASSWORD"]}
+{"tool": "elterngeld",
+ "install": "pipx install git+https://github.com/smlfg/elterngeld-cli",
+ "base_url_env": "ELTERNGELD_BASE_URL",
+ "env": {"ELTERNGELD_HEUTE": "2026-12-06"}}
 ```
 
 ## Sitzungen
 
-Jede Sitzung ist eine Nutzer-Aufgabe. Es müssen mindestens drei sein, darunter Login, Suche per Name und eine schreibende Aktion. `$` ist ein Befehl, `>` eine Eingabe, `<` eine erwartete Ausgabe und `!` der erwartete Exit-Code. Der Installationsbefehl wird von der Harness durch eine lokale Installation in ein frisches venv ersetzt.
+Jede Sitzung ist eine Nutzer-Aufgabe. `$` ist ein Befehl, `>` eine Eingabe,
+`<` eine erwartete Ausgabe und `!` der erwartete Exit-Code. Die Installation
+wird von der Harness durch eine lokale Installation in ein frisches venv
+ersetzt.
 
-### Installation und Login
+### Basiselterngeld für 3.000 € Brutto berechnen
 
-Der Login fragt im Terminal interaktiv nach Benutzer und Passwort. Das Passwort wird nicht angezeigt und nicht gespeichert; die Sitzung landet im Schlüsselbund oder in einer Datei mit Rechten 0600. Die Zugangsdaten stammen aus einem Testkonto, nie aus echten Daten.
+`berechne` nimmt das durchschnittliche Bruttomonatseinkommen der zwölf Monate
+vor der Geburt positional. Ohne `--plan` wird Basiselterngeld für die
+Lebensmonate 1–12 berechnet. Voreingestellt sind Steuerklasse I, ein Kind
+(Kinderfreibetrag 1), keine Kirchensteuer und Erwerb vor der Geburt
+sozialversicherungspflichtig (`mit-sozi`). Der Betrag 1.274,65 € ist aus dem
+Golden-Fall Brutto 3.000 €, Geburt 2026, Lohnsteuerjahr 2025 belegt
+(`tests/fixtures/golden/ergebnis.json`, Fall e228: Basisbetrag 1.274,65 €).
 
 ```ux-session
-$ pipx install git+https://github.com/smlfg/kurstool-cli
-< kurstool
-$ kurstool login
-< Benutzer:
-> max.mustermann@example.invalid
-< Passwort:
-> geheim
-< Login erfolgreich
+$ pipx install git+https://github.com/smlfg/elterngeld-cli
+$ elterngeld berechne 3000 --geburt 2026-03-10
+< Basiselterngeld: 1.274,65 € je Monat
+< Lebensmonate 1–12: Basiselterngeld
+< Summe: 15.295,80 €
+< Unverbindliche Berechnung; verbindlich entscheidet die zuständige Elterngeldstelle.
 ! exit 0
 ```
 
-### Kurse nach Namen suchen
+### Monatsplaner mit Partnermonaten und Plus/Teilzeit
 
-Der Suchbegriff ist positional. Die Ausgabe zeigt Namen und Kursnummer, damit ein Mensch ohne Nachschlagen weiterarbeiten kann.
+Der Planer zeigt das verfügbare Kontingent, den verplanten Anteil, die
+Restmonate und eine Tabelle Lebensmonat × Elternteil. Zwei Elternteile mit
+mindestens zwei Monaten beim zweiten Elternteil schöpfen die Partnermonate aus
+(§ 4 Abs. 3 BEEG): 14 Basismonate, 28 Plusmonate, 8 Bonuspunkte. Die
+anschließende Rechnung zeigt Elterngeld Plus mit Teilzeit-Einkommen nach der
+Geburt; in Lebensmonat 8 liegt das Teilzeit-Einkommen über dem Einkommen vor
+der Geburt, deshalb greift der Mindestbetrag von 150 € (§ 4a Abs. 2 BEEG).
+Der Plusbetrag 539,56 € und der Mindestbetrag 150,00 € sind aus dem
+Golden-Fall Brutto 2.500 €, Geburt 2025-04-17, Steuerklasse IV, Plan Plus,
+Teilzeit 8.–9. Lebensmonat belegt (Fall e053).
 
 ```ux-session
-$ kurstool search volleyball
-< 1) Volleyball Anfänger (Kurs 32304)
-< 2) Volleyball Fortgeschritten (Kurs 32305)
+$ elterngeld planer --a basis:1-12 --b basis:13-14
+< Basis-Kontingent: 14 Monate (12 + 2 Partnermonate)
+< Verplant: 14 Monate, übrig: 0 Monate
+< Keine Regelverstöße
+! exit 0
+$ elterngeld berechne 2500 --geburt 2025-04-17 --steuerklasse IV --plan plus:1-10 --teilzeit 8-9:3657.24
+< Plusbetrag: 539,56 € je Monat
+< Lebensmonat 8: 150,00 € (Mindestbetrag Elterngeld Plus)
+< Unverbindliche Berechnung
 ! exit 0
 ```
 
-### Kurs verbindlich buchen
+### Quellen gegen das Gesetz prüfen
 
-Die schreibende Aktion zeigt zuerst Kurs, Ort und Preis. Danach fragt sie mit Default Nein. Erst nach `j` werden alle Formularschritte bis zur endgültigen Bestätigung gesendet. Bei `N` endet der Befehl ohne Request an einen Schritt ohne `before_confirm`.
+`quellen --pruefen` lädt die BEEG-Seiten über `ELTERNGELD_BASE_URL` und
+vergleicht die Schlüsselsätze mit den hinterlegten Werten. Die Ausgabe nennt je
+Wert „bestätigt“ oder „ABWEICHEND: Gesetz geändert? Bitte prüfen“. Die
+Fake-Server-Routen und Fixtures stehen unten.
 
 ```ux-session
-$ kurstool book "Volleyball Anfänger"
-< Kurs: Volleyball Anfänger (32304)
-< Ort: Sporthalle Nord
-< Preis: 25,00 EUR
-< Buchung verbindlich? [j/N]
-> j
-< Buchung bestätigt
-< Bestätigungsnummer: KB-2026-0042
+$ elterngeld quellen --pruefen
+< § 2 BEEG: 67 Prozent – bestätigt
+< § 2 BEEG: 1 800 Euro – bestätigt
+< § 2 BEEG: 300 Euro – bestätigt
+< § 1 Abs. 8 BEEG: 175 000 Euro – bestätigt
+< Alle geprüften Werte bestätigt.
 ! exit 0
+```
+
+### Fehler: ungültige Steuerklasse
+
+Ungültige Werte für eine feste Wertemenge beenden den Befehl mit Exit 2 und
+nennen die erlaubten Werte sowie den nächsten Schritt. Es gibt keinen
+Traceback und kein Ergebnis mit Exit 0.
+
+```ux-session
+$ elterngeld netto 3000 --geburt 2026-03-10 --steuerklasse VII
+< Steuerklasse: erlaubt sind I, II, III, IV, V, VI
+! exit 2
 ```
 
 ## Lesende Routen
 
-Hier stehen alle Routen, die die Sitzungen gegen den Fake-Server brauchen. `path` wird ohne Querystring exakt verglichen; `query_contains` ist optional. Der Login ist ein POST, löst aber keine Buchung aus und gehört deshalb zu den lesenden Routen. Die Antwortdateien liegen relativ zum Repo.
+`quellen --pruefen` liest die BEEG-Einzelnormen als HTML. `path` wird ohne
+Querystring exakt verglichen. Die Antwortdateien liegen relativ zum Repo und
+enthalten die geprüften Schlüsselsätze; Zeichensatz ist UTF-8.
 
 ```ux-routes
-[{"method":"POST","path":"/login","response":"tests/fixtures/ux/login_erfolg.html","status":200,"content_type":"text/html; charset=utf-8"},
- {"method":"GET","path":"/kurse","query_contains":"volleyball","response":"tests/fixtures/ux/kurse.html","status":200,"content_type":"text/html; charset=utf-8"},
- {"method":"GET","path":"/kurse/32304","response":"tests/fixtures/ux/kurs_32304.html","status":200,"content_type":"text/html; charset=utf-8"}]
+[{"method":"GET","path":"/beeg/__1.html","response":"tests/fixtures/ux/beeg_1.html","status":200,"content_type":"text/html; charset=utf-8"},
+ {"method":"GET","path":"/beeg/__2.html","response":"tests/fixtures/ux/beeg_2.html","status":200,"content_type":"text/html; charset=utf-8"},
+ {"method":"GET","path":"/beeg/__2a.html","response":"tests/fixtures/ux/beeg_2a.html","status":200,"content_type":"text/html; charset=utf-8"},
+ {"method":"GET","path":"/beeg/__4a.html","response":"tests/fixtures/ux/beeg_4a.html","status":200,"content_type":"text/html; charset=utf-8"},
+ {"method":"GET","path":"/beeg/__4b.html","response":"tests/fixtures/ux/beeg_4b.html","status":200,"content_type":"text/html; charset=utf-8"}]
 ```
 
-## Formularschritte der schreibenden Aktion
+## Formularschritte
 
-Die Liste enthält ALLE Requests in Reihenfolge, bis die Buchung endgültig bestätigt ist. `sends` nennt Feldnamen, die im Body vorkommen müssen; ein `*` am Ende erlaubt Präfix-Treffer. `before_confirm: true` ist nur für Schritte erlaubt, die vor der `[j/N]`-Frage laufen und nichts verbindlich auslösen, zum Beispiel das Öffnen des Formulars. `live: erkundet` heißt lesend auf der echten Seite gesehen, `live: synthetisch` heißt nachgebaut und als solches markiert.
-
-```ux-formsteps
-[{"id":"formular_oeffnen","method":"POST","path":"/buchen/32304","sends":["kurs_id"],"response":"tests/fixtures/ux/buchen_formular.html","before_confirm":true,"live":"erkundet"},
- {"id":"teilnehmerdaten","method":"POST","path":"/buchen/32304","sends":["vorname","nachname","email","statusgruppe"],"response":"tests/fixtures/ux/buchen_uebersicht.html","live":"synthetisch"},
- {"id":"verbindlich","method":"POST","path":"/buchen/32304","sends":["bestaetigungstoken"],"response":"tests/fixtures/ux/buchen_bestaetigt.html","final":true,"live":"synthetisch"}]
-```
-
-Der letzte Schritt trägt `"final": true`. Fehlt ein Schritt oder endet die Aktion nach dem ersten Request, meldet `ux_check.py` UX08 und `ux_session.py` bricht den Lauf ab. Beide Gates müssen grün sein, bevor der Build als fertig gilt.
+Das Tool hat keine schreibende Aktion und damit keine Formularschritte. Bei
+`quellen --pruefen` werden ausschließlich GET-Requests gelesen; bei allen
+anderen Befehlen findet kein Netzwerkzugriff statt.
