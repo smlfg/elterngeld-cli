@@ -7,6 +7,7 @@ from typing import Any
 
 from .datum import add_jahre, add_monate
 from .netto import (
+    NettoErgebnis,
     _bemessungsgrundlage_aus_monaten,
     _ist_uebergangsbereich,
     _regelmaessiges_arbeitsentgelt,
@@ -59,6 +60,7 @@ class Ergebnis:
     brutto_plus: float
     netto_plus: float
     elterngeld_et_plus: float
+    netto_ergebnis: NettoErgebnis | None = None
 
 
 def werbekostenpauschale(geburt: date) -> float:
@@ -315,9 +317,10 @@ def berechne(
         "nein": NEIN,
     }[erwerb]
 
+    netto_ergebnis: NettoErgebnis | None = None
     if netto_vor_geburt is None:
         if status != NEIN:
-            netto_vor_geburt = netto_berechnen(
+            netto_ergebnis = netto_berechnen(
                 geburt,
                 brutto,
                 steuerklasse,
@@ -327,7 +330,8 @@ def berechne(
                 erwerb,
                 krankenversichert,
                 rentenversichert,
-            ).netto
+            )
+            netto_vor_geburt = netto_ergebnis.netto
         else:
             netto_vor_geburt = 0.0
 
@@ -503,4 +507,5 @@ def berechne(
         brutto_plus=auf_cent(brutto_plus),
         netto_plus=auf_cent(netto_plus),
         elterngeld_et_plus=auf_cent(eg_et_plus),
+        netto_ergebnis=netto_ergebnis,
     )

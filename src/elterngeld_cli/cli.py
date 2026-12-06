@@ -18,10 +18,12 @@ from .elterngeld import (
     Geschwisterkind,
     Zeitraum,
     berechne,
+    werbekostenpauschale,
 )
-from .netto import ERWERBSARTEN, netto_berechnen
+from .netto import ERWERBSARTEN, NettoErgebnis, netto_berechnen
 from .planer import plane
-from .quellen import quellen_json, pruefen
+from .quellen import STAND, quellen_json, pruefen
+from .rundung import auf_cent
 
 DISCLAIMER = (
     "Unverbindliche Berechnung; verbindlich entscheidet die zuständige "
@@ -198,6 +200,205 @@ def _euro(wert: float) -> str:
     return text.replace(",", "X").replace(".", ",").replace("X", ".") + " €"
 
 
+ABZUG_SCHRITTE = (
+    "Lohnsteuer",
+    "Solidaritätszuschlag",
+    "Kirchensteuer",
+    "Kranken- und Pflegeversicherung",
+    "Rentenversicherung",
+    "Arbeitslosenversicherung",
+)
+
+
+def _minus(wert: float) -> float:
+    """Abzug als negative Zahl; 0 bleibt 0 (kein −0 im JSON)."""
+    return -wert if wert else 0.0
+
+
+def _netto_schritte(erg: NettoErgebnis) -> list[dict[str, Any]]:
+    """Abzüge je Posten, so wie netto.py sie aufschlüsselt."""
+    jahr = erg.lohnsteuerjahr
+    return [
+        {"schritt": "Brutto", "wert": erg.brutto, "quelle": "Eingabe"},
+        {
+            "schritt": "Lohnsteuer",
+            "wert": _minus(erg.lohnsteuer),
+            "quelle": f"§ 39b EStG, Programmablaufplan {jahr} (§ 2e Abs. 1 BEEG)",
+        },
+        {
+            "schritt": "Solidaritätszuschlag",
+            "wert": _minus(erg.solidaritaetszuschlag),
+            "quelle": "§ 4 SolZG 1995 (§ 2e Abs. 4 BEEG)",
+        },
+        {
+            "schritt": "Kirchensteuer",
+            "wert": _minus(erg.kirchensteuer),
+            "quelle": "§ 2e Abs. 5 BEEG: 8 Prozent, nur mit --kirchensteuer",
+        },
+        {
+            "schritt": "Kranken- und Pflegeversicherung",
+            "wert": _minus(erg.krankenversicherung),
+            "quelle": "§ 2f Abs. 1 Nr. 1 BEEG: 9 Prozent Pauschale",
+        },
+        {
+            "schritt": "Rentenversicherung",
+            "wert": _minus(erg.rentenversicherung),
+            "quelle": "§ 2f Abs. 1 Nr. 2 BEEG: 10 Prozent Pauschale",
+        },
+        {
+            "schritt": "Arbeitslosenversicherung",
+            "wert": _minus(erg.arbeitslosenversicherung),
+            "quelle": "§ 2f Abs. 1 Nr. 3 BEEG: 2 Prozent Pauschale",
+        },
+        {
+            "schritt": "Bemessungsnetto",
+            "wert": erg.netto,
+            "quelle": "§ 2 Abs. 3 BEEG: Brutto abzüglich Steuern und Sozialabgaben",
+        },
+    ]
+
+
+def _rechenweg_berechne(ergebnis: Any, w: dict[str, Any]) -> list[dict[str, Any]]:
+    """Schritt für Schritt von Brutto bis zu den Zuschlägen, je mit Paragraph."""
+    schritte: list[dict[str, Any]] = []
+    nein = w["erwerb"] == "nein"
+    erg = ergebnis.netto_ergebnis
+    if nein:
+        schritte.append(
+            {
+                "schritt": "Bemessungsnetto",
+                "wert": ergebnis.bemessungsnetto,
+                "quelle": (
+                    "§ 2 Abs. 3 BEEG: bei --erwerb nein wird kein "
+                    "Erwerbseinkommen vor der Geburt angesetzt"
+                ),
+            }
+        )
+    elif w["netto_wert"] is not None:
+        schritte.append(
+            {
+                "schritt": "Bemessungsnetto",
+                "wert": ergebnis.bemessungsnetto,
+                "quelle": "§ 2 Abs. 3 BEEG, Eingabe über --netto (vor Werbungskostenpauschale)",
+            }
+        )
+    elif erg is not None:
+        schritte.extend(_netto_schritte(erg))
+    if not nein:
+        wkp = werbekostenpauschale(w["geburt"])
+        bezugswert = auf_cent(max(ergebnis.bemessungsnetto - wkp, 0.0))
+        schritte.extend(
+            [
+                {
+                    "schritt": "Werbungskostenpauschale",
+                    "wert": _minus(wkp),
+                    "quelle": (
+                        "§ 2e Abs. 2 BEEG: Arbeitnehmer-Pauschbetrag, "
+                        f"1.230 € pro Jahr ÷ 12 = {_euro(wkp)}"
+                    ),
+                },
+                {
+                    "schritt": "Bezugswert",
+                    "wert": bezugswert,
+                    "quelle": (
+                        "§ 2 Abs. 2 BEEG: Bemessungsnetto abzüglich "
+                        "Werbungskostenpauschale"
+                    ),
+                },
+                {
+                    "schritt": "Ersatzrate",
+                    "wert": ergebnis.ersatzrate,
+                    "quelle": (
+                        "§ 2 Abs. 2 BEEG: 67 Prozent ± 0,1 Prozentpunkte je 2 € "
+                        "unter 1.000 € beziehungsweise über 1.200 € "
+                        "(100 Prozent ab 340 €, 65 Prozent ab 1.240 €)"
+                    ),
+                },
+                {
+                    "schritt": "Basiselterngeld",
+                    "wert": ergebnis.basisbetrag,
+                    "quelle": (
+                        "§ 2 Abs. 1 und 4 BEEG: Ersatzrate × Bezugswert, "
+                        "mindestens 300 €, höchstens 1.800 €"
+                    ),
+                },
+                {
+                    "schritt": "Elterngeld Plus",
+                    "wert": ergebnis.plusbetrag,
+                    "quelle": (
+                        "§ 4a Abs. 1 BEEG: Hälfte des Basiselterngeldes, "
+                        "mindestens 150 €"
+                    ),
+                },
+            ]
+        )
+    else:
+        schritte.extend(
+            [
+                {
+                    "schritt": "Ersatzrate",
+                    "wert": ergebnis.ersatzrate,
+                    "quelle": "§ 2 Abs. 2 BEEG (ohne Erwerbseinkommen ohne Bedeutung)",
+                },
+                {
+                    "schritt": "Basiselterngeld",
+                    "wert": ergebnis.basisbetrag,
+                    "quelle": "§ 2 Abs. 4 BEEG: Mindestbetrag 300 €",
+                },
+                {
+                    "schritt": "Elterngeld Plus",
+                    "wert": ergebnis.plusbetrag,
+                    "quelle": "§ 4a Abs. 1 BEEG: Hälfte des Basiselterngeldes, mindestens 150 €",
+                },
+            ]
+        )
+    geschwister = next(
+        (m["geschwisterbonus"] for m in ergebnis.monate if m["geschwisterbonus"] > 0), 0.0
+    )
+    if geschwister:
+        schritte.append(
+            {
+                "schritt": "Geschwisterbonus",
+                "wert": geschwister,
+                "quelle": (
+                    "§ 2a Abs. 1 BEEG: 10 Prozent, mindestens 75 € "
+                    "(Elterngeld Plus: mindestens 37,50 €)"
+                ),
+            }
+        )
+    mehrlinge = next(
+        (m["mehrlingszuschlag"] for m in ergebnis.monate if m["mehrlingszuschlag"] > 0),
+        0.0,
+    )
+    if mehrlinge:
+        schritte.append(
+            {
+                "schritt": "Mehrlingszuschlag",
+                "wert": mehrlinge,
+                "quelle": (
+                    "§ 2a Abs. 4 BEEG: 300 € je weiteres Kind "
+                    "(Elterngeld Plus: 150 €)"
+                ),
+            }
+        )
+    return schritte
+
+
+def _rechenweg_text(schritte: list[dict[str, Any]]) -> list[str]:
+    """Kurze, eingerückte Textfassung des Rechenwegs für das Terminal."""
+    zeilen = ["Rechenweg:"]
+    for schritt in schritte:
+        wert = schritt["wert"]
+        if schritt["schritt"] in ABZUG_SCHRITTE and wert == 0:
+            continue
+        if schritt["schritt"] == "Ersatzrate":
+            text = f"{wert:.3f}".replace(".", ",")
+        else:
+            text = _euro(wert)
+        zeilen.append(f"  {schritt['schritt']}: {text} ({schritt['quelle']})")
+    return zeilen
+
+
 def _json_ausgabe(daten: dict[str, Any]) -> None:
     print(json.dumps(daten, ensure_ascii=False, separators=(",", ":")))
 
@@ -316,6 +517,13 @@ def _netto_kommando(args: argparse.Namespace, json_flag: bool) -> int:
     w = _gemeinsame_werte(args)
     if w["netto_wert"] is not None:
         netto = w["netto_wert"]
+        schritte: list[dict[str, Any]] = [
+            {
+                "schritt": "Bemessungsnetto",
+                "wert": netto,
+                "quelle": "§ 2 Abs. 3 BEEG, Eingabe über --netto",
+            }
+        ]
         daten = {
             "netto": netto,
             "brutto": 0.0,
@@ -326,7 +534,7 @@ def _netto_kommando(args: argparse.Namespace, json_flag: bool) -> int:
                 "sozialabgaben": 0.0,
             },
             "lohnsteuerjahr": min(w["geburt"].year - 1, 2026),
-            "rechenweg": [],
+            "rechenweg": schritte,
             "hinweise": ["Bemessungsnetto direkt übernommen."],
             "disclaimer": DISCLAIMER,
         }
@@ -342,25 +550,9 @@ def _netto_kommando(args: argparse.Namespace, json_flag: bool) -> int:
             w["krankenversichert"],
             w["rentenversichert"],
         )
+        schritte = _netto_schritte(ergebnis)
         daten = ergebnis.als_json()
-        daten["rechenweg"] = [
-            {"schritt": "Brutto", "wert": ergebnis.brutto, "quelle": "Eingabe"},
-            {
-                "schritt": "Lohnsteuer",
-                "wert": ergebnis.lohnsteuer,
-                "quelle": "§ 39b EStG, Programmablaufplan",
-            },
-            {
-                "schritt": "Sozialabgaben",
-                "wert": ergebnis.sozialabgaben,
-                "quelle": "§ 2f BEEG",
-            },
-            {
-                "schritt": "Bemessungsnetto",
-                "wert": ergebnis.netto,
-                "quelle": "§ 2 Abs. 3 BEEG",
-            },
-        ]
+        daten["rechenweg"] = schritte
         daten["hinweise"] = (
             ["Annahme: Geburt heute"] if w["geburt_angenommen"] else []
         )
@@ -373,12 +565,9 @@ def _netto_kommando(args: argparse.Namespace, json_flag: bool) -> int:
     if w["netto_wert"] is not None:
         print(f"Bemessungsnetto: {_euro(w['netto_wert'])}")
     else:
-        print(f"Brutto: {_euro(daten['brutto'])}")
-        print(f"Lohnsteuer: {_euro(daten['abzuege']['lohnsteuer'])}")
-        print(f"Solidaritätszuschlag: {_euro(daten['abzuege']['solidaritaetszuschlag'])}")
-        print(f"Kirchensteuer: {_euro(daten['abzuege']['kirchensteuer'])}")
-        print(f"Sozialabgaben: {_euro(daten['abzuege']['sozialabgaben'])}")
         print(f"Bemessungsnetto: {_euro(daten['netto'])}")
+        for zeile in _rechenweg_text(schritte):
+            print(zeile)
     if w["geburt_angenommen"]:
         print("Annahme: Geburt heute")
     print(DISCLAIMER)
@@ -422,6 +611,7 @@ def _berechne_kommando(args: argparse.Namespace, json_flag: bool) -> int:
         }
         for m in ergebnis.monate
     ]
+    schritte = _rechenweg_berechne(ergebnis, w)
     daten = {
         "basisbetrag": ergebnis.basisbetrag,
         "plusbetrag": ergebnis.plusbetrag,
@@ -429,28 +619,12 @@ def _berechne_kommando(args: argparse.Namespace, json_flag: bool) -> int:
         "ersatzrate": ergebnis.ersatzrate,
         "monate": monate,
         "summe": ergebnis.summe,
-        "rechenweg": [
-            {
-                "schritt": "Bemessungsnetto",
-                "wert": ergebnis.bemessungsnetto,
-                "quelle": "§ 2 Abs. 3 BEEG",
-            },
-            {
-                "schritt": "Ersatzrate",
-                "wert": ergebnis.ersatzrate,
-                "quelle": "§ 2 Abs. 1–2 BEEG",
-            },
-            {
-                "schritt": "Basiselterngeld",
-                "wert": ergebnis.basisbetrag,
-                "quelle": "§ 2 Abs. 1 und 4 BEEG",
-            },
-        ],
+        "rechenweg": schritte,
         "hinweise": ["Annahme: Geburt heute"] if w["geburt_angenommen"] else [],
         "quellen": [
-            {"paragraph": "§ 2 BEEG", "stand": "2026-12-06"},
-            {"paragraph": "§ 2a BEEG", "stand": "2026-12-06"},
-            {"paragraph": "§ 4a BEEG", "stand": "2026-12-06"},
+            {"paragraph": "§ 2 BEEG", "stand": STAND},
+            {"paragraph": "§ 2a BEEG", "stand": STAND},
+            {"paragraph": "§ 4a BEEG", "stand": STAND},
         ],
         "disclaimer": DISCLAIMER,
     }
@@ -479,6 +653,8 @@ def _berechne_kommando(args: argparse.Namespace, json_flag: bool) -> int:
                 zusatz = " (Mindestbetrag Elterngeld Plus)"
             print(f"Lebensmonat {m['lebensmonat']}: {_euro(m['betrag'])}{zusatz}")
     print(f"Summe: {_euro(ergebnis.summe)}")
+    for zeile in _rechenweg_text(schritte):
+        print(zeile)
     if w["geburt_angenommen"]:
         print("Annahme: Geburt heute")
     print(DISCLAIMER)
