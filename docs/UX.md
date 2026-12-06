@@ -36,7 +36,7 @@ Lebensmonate 1–12 berechnet. Voreingestellt sind Steuerklasse I, ein Kind
 (Kinderfreibetrag 1), keine Kirchensteuer und Erwerb vor der Geburt
 sozialversicherungspflichtig (`mit-sozi`). Der Betrag 1.274,65 € ist aus dem
 Golden-Fall Brutto 3.000 €, Geburt 2026, Lohnsteuerjahr 2025 belegt
-(`tests/fixtures/golden/ergebnis.json`, Fall e228: Basisbetrag 1.274,65 €).
+(`tests/fixtures/golden/ergebnis.json`, Array-Index 228: Basisbetrag 1.274,65 €).
 
 ```ux-session
 $ pipx install git+https://github.com/smlfg/elterngeld-cli
@@ -59,7 +59,7 @@ Geburt; in Lebensmonat 8 liegt das Teilzeit-Einkommen über dem Einkommen vor
 der Geburt, deshalb greift der Mindestbetrag von 150 € (§ 4a Abs. 2 BEEG).
 Der Plusbetrag 539,56 € und der Mindestbetrag 150,00 € sind aus dem
 Golden-Fall Brutto 2.500 €, Geburt 2025-04-17, Steuerklasse IV, Plan Plus,
-Teilzeit 8.–9. Lebensmonat belegt (Fall e053).
+Teilzeit 8.–9. Lebensmonat belegt (Array-Index 53).
 
 ```ux-session
 $ elterngeld planer --a basis:1-12 --b basis:13-14

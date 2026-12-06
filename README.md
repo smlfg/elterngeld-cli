@@ -33,7 +33,7 @@ ist der einzige Befehl mit Netzwerkzugriff und respektiert
 
 Globale Optionen wie `--json`, `--help` und `--version` funktionieren vor und
 nach dem Unterkommando. Fehler nennen den nächsten Schritt und beenden den
-Prozess mit einem eigenen Exit-Code (0 ok, 1 Quelle/ nicht gefunden, 2
+Prozess mit einem eigenen Exit-Code (0 ok, 1 Quelle/nicht gefunden, 2
 Eingabe, 3 Netz). Ausgaben mit Beträgen sind deutsch formatiert
 (`1.274,65 €`), `--json` liefert maschinenlesbare Daten.
 
@@ -63,6 +63,6 @@ python3 tests/harness/ux_check.py .
 python3 tests/harness/ux_session.py .
 ```
 
-Lizenz: EUPL-1.2. Die Rechenlogik ist eine portsierte Nachbildung des
+Lizenz: EUPL-1.2. Die Rechenlogik ist eine portierte Nachbildung des
 offiziellen Elterngeldrechners (EUPL-1.2); die BEEG-Texte stammen von
 gesetze-im-internet.de. Details in [`NOTICE.md`](NOTICE.md).
