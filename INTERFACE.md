@@ -47,6 +47,12 @@ Bei fehlendem `--geburt` gilt das heutige Datum, und die Ausgabe enthält den
 Hinweis `Annahme: Geburt heute`. `ELTERNGELD_HEUTE=JJJJ-MM-TT` setzt das Datum
 nur für deterministische Tests.
 
+Alle Beträge (`BRUTTO`, `--netto`, `--zve`, `--faktor`, `--kinderfreibetrag`,
+`--teilzeit`-Brutto) akzeptieren Punkt **oder** Komma als Dezimaltrenner:
+`3000.50` und `3000,50` sind derselbe Wert. Ein Punkt ist immer
+Dezimaltrenner, Tausenderzeichen sind nicht vorgesehen — `3.000,50` endet mit
+Exit 2 („Brutto muss eine Zahl >= 0 sein“).
+
 ## `netto`
 
 ```text
